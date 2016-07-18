@@ -1,11 +1,45 @@
 ## Sensor modules
 
+### Temperature
+[SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
+
 ### Inertial measurement unit (IMU)
 - [SparkFun 9 Degrees of Freedom - Razor IMU](https://www.sparkfun.com/products/10736)
+- [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL335](https://www.sparkfun.com/products/9269)
+- [SparkFun Triple Axis Accelerometer and Gyro Breakout - MPU-6050](https://www.sparkfun.com/products/11028)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL345](https://www.sparkfun.com/products/9836)
+- [SparkFun 9 Degrees of Freedom - Sensor Stick](https://www.sparkfun.com/products/10724)
+- [SparkFun 6 Degrees of Freedom IMU Digital Combo Board - ITG3200/ADXL345](https://www.sparkfun.com/products/10121)
+- [SparkFun Triple Axis Accelerometer Breakout - MMA8452Q](https://www.sparkfun.com/products/12756)
 
-### Human Body
+### Environmental
+- [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
+- [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
+- [Humidity and Temperature Sensor - RHT03](https://www.sparkfun.com/products/10167)
+- [SparkFun Humidity and Temperature Sensor Breakout - Si7021](https://www.sparkfun.com/products/13763)
+- [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
+- [SparkFun Humidity and Temperature Sensor Breakout - SHT15](https://www.sparkfun.com/products/13683)
+
+### Bio Medical
 - [SparkFun MyoWare Muscle Sensor Development Kit](https://www.sparkfun.com/products/13772)
+- [MyoWare Muscle Sensor](https://www.sparkfun.com/products/13723)
+- [SparkFun Single Lead Heart Rate Monitor - AD8232](https://www.sparkfun.com/products/12650)
+- [Pulse Sensor](https://www.sparkfun.com/products/11574)
+
+### Force and Flex
+- [SparkFun SparkFun Load Cell Amplifier - HX711](https://www.sparkfun.com/products/13230)
+- [SparkFun Flex Sensor 2.2"](https://www.sparkfun.com/products/10264)
+- [Force Sensitive Resistor 0.5"](https://www.sparkfun.com/products/9375)
+- [Flex Sensor 4.5"](https://www.sparkfun.com/products/8606)
 
 ### Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
-- [SparkFun SparkFun Load Cell Amplifier - HX711](https://www.sparkfun.com/products/13230)
+- [SparkFun RFID Starter Kit](https://www.sparkfun.com/products/13198)
+- [SparkFun HMC6343 Breakout](https://www.sparkfun.com/products/12916)
+- [SparkFun Sound Detector](https://www.sparkfun.com/products/12642)
+- [SparkFun MEMS Microphone Breakout - INMP401 (ADMP401)](https://www.sparkfun.com/products/9868)
+- [RFID Reader ID-12LA (125 kHz)](https://www.sparkfun.com/products/11827)
+- [Fingerprint Scanner - TTL (GT-511C3)](https://www.sparkfun.com/products/11792)
+- [SparkFun Electret Microphone Breakout](https://www.sparkfun.com/products/12758)
+- [Force Sensitive Resistor - Square](https://www.sparkfun.com/products/9376)
