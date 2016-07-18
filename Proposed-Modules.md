@@ -1,4 +1,30 @@
-## Sensor modules
+## Quantity-Specific Modules
+Discrete modules for measuring a specific type of quantity (temperature, distance, etc.).
+
+### Inertial Measurement Unit (IMU)
+Modules that uses gyros, accelerometers, or compass. This seems very popular.
+
+### Temperature - Thermocouple
+Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocoules
+
+### Temperature - RTD
+Resistive temperature devices have the benefit of low cost and high accuracy. This is great if you know your general measurement range.
+
+### Encoders
+Rotary and linear encoders. Each module port has at least two interrupt enabled GPIO pins.
+
+### Humidity
+The module can measure humidity directly on the module PCB. It could also measure humidity from a wired probe. This would be good for measuring humidity inside an environmental chamber
+
+## Task-Specific Modules
+These are modules for a specific task (e.g. beer brewing, power supply testing, etc.).
+
+### Reflow oven controller
+- How many temperature inputs?
+- How many control outputs?
+- What else is needed?
+
+## Reference Material
 This page lists resources we can use for various sensors.
 
 ### Temperature
