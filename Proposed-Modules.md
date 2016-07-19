@@ -193,6 +193,17 @@ Module to interface with a flex sensor. This enables measurement of how much an 
 
 ## GPS Unit
 
+**Use cases**
+
+**Related modules and resources**
+- [Adafruit UP501 Breadboard-friendly 66 channel GPS module w/10 Hz updates - MTK3329](https://www.adafruit.com/products/660)
+- [Adafruit Coobro Geo Kit - DIY GPS Geocaching Pendant](https://www.adafruit.com/products/652)
+- [Adafruit EM-406A GPS Module](https://www.adafruit.com/products/99)
+- [Adafruit Flora Wearable Ultimate GPS Module](https://www.adafruit.com/products/1059)
+- [Adafruit Ultimate GPS Module - 66 channel w/10 Hz updates - MTK3339 chipset](https://www.adafruit.com/products/790)
+- [Adafruit Ultimate GPS Logger Shield - Includes GPS Module](https://www.adafruit.com/products/1272)
+- [Adafruit Ultimate GPS FeatherWing](https://www.adafruit.com/products/3133)
+- [Adafruit Ultimate GPS Breakout - 66 channel w/10 Hz updates - Version 3](https://www.adafruit.com/products/746)
 
 ## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
