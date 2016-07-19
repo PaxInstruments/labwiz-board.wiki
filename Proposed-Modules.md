@@ -4,7 +4,7 @@ Discrete modules for measuring a specific type of quantity (temperature, distanc
 ## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
 
-**Similar modules**
+**Related modules and resources**
 - [SparkFun 9 Degrees of Freedom - Razor IMU](https://www.sparkfun.com/products/10736)
 - [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284)
 - [SparkFun Triple Axis Accelerometer Breakout - ADXL335](https://www.sparkfun.com/products/9269)
@@ -32,21 +32,24 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 ## Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
 
+**Related modules and resources**
 - [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
 - [SparkFun Thermocouple Connector - PCC-SMP-K](https://www.sparkfun.com/products/13612)
 - [SparkFun Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266)
-
-- [SparkFun Temperature Sensor - TMP36](https://www.sparkfun.com/products/10988)
-- [SparkFun Digital Temperature Sensor Breakout - TMP102](https://www.sparkfun.com/products/11931)
-- [SparkFun One Wire Digital Temperature Sensor - DS18B20](https://www.sparkfun.com/products/245)
+- [SparkFun Temperature Sensor - TMP36](https://www.sparkfun.com/products/10988) (PCB-mounted sensor)
+- [SparkFun Digital Temperature Sensor Breakout - TMP102](https://www.sparkfun.com/products/11931) (PCB-mounted sensor)
+- [SparkFun One Wire Digital Temperature Sensor - DS18B20](https://www.sparkfun.com/products/245) (PCB-mounted sensor)
 
 ## Temperature - IR
 
+**Related modules and resources**
 - [SparkFun Infrared Thermometer - MLX90614](https://www.sparkfun.com/products/9570)
 - [SparkFun Infrared Temperature Breakout - TMP006](https://www.sparkfun.com/products/11859)
 
 ## Temperature - RTD
 Resistive temperature devices have the benefit of low cost and high accuracy. This is great if you know your general measurement range.
+
+**Related modules and resources**
 - [SparkFun Thermistor 10K](https://www.sparkfun.com/products/250)
 - [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
 - [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
@@ -56,6 +59,12 @@ Rotary and linear encoders. Each module port has at least two interrupt enabled 
 
 ## Humidity
 The module can measure humidity directly on the module PCB. It could also measure humidity from a wired probe. This would be good for measuring humidity inside an environmental chamber
+
+**Related modules and resources**
+- [SparkFun Humidity and Temperature Sensor - RHT03](https://www.sparkfun.com/products/10167)
+- [SparkFun Humidity and Temperature Sensor Breakout - Si7021](https://www.sparkfun.com/products/13763)
+- [SparkFun Humidity and Temperature Sensor Breakout - SHT15](https://www.sparkfun.com/products/13683)
+- [SparkFun Humidity and Temperature Sensor Breakout - HIH6130](https://www.sparkfun.com/products/11295)
 
 # Task-Specific Modules
 These are modules for a specific task (e.g. beer brewing, power supply testing, etc.).
@@ -84,13 +93,9 @@ This page lists resources we can use for various sensors.
 ## Environmental
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
 - [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
-- [SparkFun Humidity and Temperature Sensor - RHT03](https://www.sparkfun.com/products/10167)
-- [SparkFun Humidity and Temperature Sensor Breakout - Si7021](https://www.sparkfun.com/products/13763)
 - [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
-- [SparkFun Humidity and Temperature Sensor Breakout - SHT15](https://www.sparkfun.com/products/13683)
 - [SparkFun Atmospheric Sensor Breakout - BME280](https://www.sparkfun.com/products/13676)
 - [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
-- [SparkFun Humidity and Temperature Sensor Breakout - HIH6130](https://www.sparkfun.com/products/11295)
 - [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
 - [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
 - [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
