@@ -1,6 +1,70 @@
 # Quantity-Specific Modules
 Discrete modules for measuring a specific type of quantity (temperature, distance, etc.).
 
+## IR Transceiver
+
+**Related modules and resources**
+- [SparkFun Programmable IR Receiver - SIS-2](https://www.sparkfun.com/products/8753)
+- [SparkFun IR Receiver Diode - TSOP38238](https://www.sparkfun.com/products/10266)
+- [SparkFun Infrared Emitters and Detectors](https://www.sparkfun.com/products/241)
+- [SparkFun Line Sensor Breakout - QRE1113 (Digital)](https://www.sparkfun.com/products/9454)
+- [SparkFun Line Follower Array](https://www.sparkfun.com/products/13582)
+- [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
+
+## Camera Module
+
+**Related modules and resources**
+- [SparkFun CMOS Camera Module - 728x488](https://www.sparkfun.com/products/11745)
+- [SparkFun LinkSprite JPEG Color Camera TTL Interface - Infrared](https://www.sparkfun.com/products/11610)
+
+## UV Sensor
+
+**Related modules and resources**
+- [SparkFun UV Sensor Breakout - ML8511](https://www.sparkfun.com/products/12705)
+
+## RGB Sensor
+
+**Related modules and resources**
+- [SparkFun RGB Light Sensor - ISL29125](https://www.sparkfun.com/products/12829)
+
+## Light Sensor
+
+**Related modules and resources**
+- [SparkFun Luminosity Sensor Breakout - TSL2561](https://www.sparkfun.com/products/12055)
+- [SparkFun Ambient Light Sensor Breakout - TEMT6000](https://www.sparkfun.com/products/8688)
+- [SparkFun Mini Photocell](https://www.sparkfun.com/products/9088)
+- [SparkFun Light to Frequency Converter - TSL235R](https://www.sparkfun.com/products/9768)
+
+## Photo Event Detector
+
+**Related modules and resources**
+- [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
+- [SparkFun Photo Interrupter - GP1A57HRJ00F](https://www.sparkfun.com/products/9299)
+- [SparkFun Photo Interrupter Breakout Board - GP1A57HRJ00F](https://www.sparkfun.com/products/9322)
+
+## Gas Sensor
+
+**Related modules and resources**
+
+## pH Sensor
+This may be complex enough to require a full sized module.
+
+**Related modules and resources**
+- [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
+
+## Force Sensor
+
+**Related modules and resources**
+
+## Flex Sensor
+
+**Related modules and resources**
+
+## Soil Moisture
+
+**Related modules and resources**
+- [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
+
 ## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
 
@@ -28,6 +92,7 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun RedBot Sensor - Accelerometer](https://www.sparkfun.com/products/12589)
 - [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
 - [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
+- [SparkFun 6 Degrees of Freedom Breakout - LSM303C](https://www.sparkfun.com/products/13303)
 
 ## Barometric Pressure
 - [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
@@ -50,6 +115,7 @@ Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-t
 **Related modules and resources**
 - [SparkFun Infrared Thermometer - MLX90614](https://www.sparkfun.com/products/9570)
 - [SparkFun Infrared Temperature Breakout - TMP006](https://www.sparkfun.com/products/11859)
+- [SparkFun IR Thermometer Evaluation Board - MLX90614](https://www.sparkfun.com/products/10740)
 
 ## Temperature - RTD
 Resistive temperature devices have the benefit of low cost and high accuracy. This is great if you know your general measurement range.
@@ -108,9 +174,7 @@ This page lists resources we can use for various sensors.
 ## Environmental
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
 - [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
-- [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
 - [SparkFun Atmospheric Sensor Breakout - BME280](https://www.sparkfun.com/products/13676)
-- [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
 
 ## Bio Medical / Biometric
 - [SparkFun MyoWare Muscle Sensor Development Kit](https://www.sparkfun.com/products/13772)
@@ -189,24 +253,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ0](https://www.sparkfun.com/products/8502)
 
 ## Light
-- [SparkFun Programmable IR Receiver - SIS-2](https://www.sparkfun.com/products/8753)
-- [SparkFun CMOS Camera Module - 728x488](https://www.sparkfun.com/products/11745)
-- [SparkFun Light to Frequency Converter - TSL235R](https://www.sparkfun.com/products/9768)
-- [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
-- [SparkFun Line Sensor Breakout - QRE1113 (Digital)](https://www.sparkfun.com/products/9454)
-- [SparkFun Photo Interrupter - GP1A57HRJ00F](https://www.sparkfun.com/products/9299)
-- [SparkFun Photo Interrupter Breakout Board - GP1A57HRJ00F](https://www.sparkfun.com/products/9322)
-- [SparkFun IR Receiver Diode - TSOP38238](https://www.sparkfun.com/products/10266)
-- [SparkFun Line Follower Array](https://www.sparkfun.com/products/13582)
-- [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
-- [SparkFun Luminosity Sensor Breakout - TSL2561](https://www.sparkfun.com/products/12055)
-- [SparkFun IR Thermometer Evaluation Board - MLX90614](https://www.sparkfun.com/products/10740)
-- [SparkFun Ambient Light Sensor Breakout - TEMT6000](https://www.sparkfun.com/products/8688)
-- [SparkFun UV Sensor Breakout - ML8511](https://www.sparkfun.com/products/12705)
-- [SparkFun RGB Light Sensor - ISL29125](https://www.sparkfun.com/products/12829)
-- [SparkFun Infrared Emitters and Detectors](https://www.sparkfun.com/products/241)
-- [SparkFun Mini Photocell](https://www.sparkfun.com/products/9088)
-- [SparkFun LinkSprite JPEG Color Camera TTL Interface - Infrared](https://www.sparkfun.com/products/11610)
 
 ## Gas
 - [SparkFun Gas Sensor Breakout Board](https://www.sparkfun.com/products/8891)
@@ -249,7 +295,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun SoftPot Membrane Potentiometer - 500mm](https://www.sparkfun.com/products/8681)
 - [SparkFun Load Cell - 10kg, Straight Bar (TAL220)](https://www.sparkfun.com/products/13329)
 - [SparkFun Tilt Sensor - AT407](https://www.sparkfun.com/products/10289)
-- [SparkFun 6 Degrees of Freedom Breakout - LSM303C](https://www.sparkfun.com/products/13303)
 - [SparkFun LinkSprite JPEG Color Camera TTL Interface - 2MP](https://www.sparkfun.com/products/12804)
 - [SparkFun ToF Range Finder Breakout - VL6180](https://www.sparkfun.com/products/12784)
 - [SparkFun Coulomb Counter Breakout - LTC4150](https://www.sparkfun.com/products/12052)
