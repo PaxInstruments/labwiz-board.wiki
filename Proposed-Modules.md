@@ -29,6 +29,11 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
 - [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
 
+## Barometric Pressure
+- [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
+- [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
+- [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
+
 ## Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
 
@@ -54,6 +59,29 @@ Resistive temperature devices have the benefit of low cost and high accuracy. Th
 - [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
 - [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
 
+## RFID
+
+**Related modules and resources**
+- [SparkFun RFID Starter Kit](https://www.sparkfun.com/products/13198)
+- [SparkFun RFID Reader ID-12LA (125 kHz)](https://www.sparkfun.com/products/11827)
+- [SparkFun RFID USB Reader](https://www.sparkfun.com/products/9963)
+- [SparkFun RFID Reader ID-3LA (125 kHz)](https://www.sparkfun.com/products/11862)
+- [SparkFun RFID Reader Breakout](https://www.sparkfun.com/products/13030)
+- [SparkFun RFID Tag (125kHz)](https://www.sparkfun.com/products/8310)
+- [SparkFun RFID Module - SM130 MIFARE® (13.56 MHz)](https://www.sparkfun.com/products/10126)
+- [SparkFun RFID Evaluation Shield - 13.56MHz](https://www.sparkfun.com/products/10406)
+- [SparkFun RFID Reader ID-20LA (125 kHz)](https://www.sparkfun.com/products/11828)
+
+## Magnetic Strip Reader
+
+**Related modules and resources**
+- [SparkFun Magnetic Card Reader](https://www.sparkfun.com/products/11096)
+- [SparkFun Magnetic Card Blank - Low Coercivity](https://www.sparkfun.com/products/8675)
+
+## Barcode Scanner
+
+**Related modules and resources**
+
 ## Encoders
 Rotary and linear encoders. Each module port has at least two interrupt enabled GPIO pins.
 
@@ -77,28 +105,12 @@ These are modules for a specific task (e.g. beer brewing, power supply testing, 
 # Reference Material
 This page lists resources we can use for various sensors.
 
-## Temperature
-- [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
-- [SparkFun Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266)
-- [SparkFun Thermistor 10K](https://www.sparkfun.com/products/250)
-- [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
-- [SparkFun Infrared Thermometer - MLX90614](https://www.sparkfun.com/products/9570)
-- [SparkFun Temperature Sensor - TMP36](https://www.sparkfun.com/products/10988)
-- [SparkFun Digital Temperature Sensor Breakout - TMP102](https://www.sparkfun.com/products/11931)
-- [SparkFun Infrared Temperature Breakout - TMP006](https://www.sparkfun.com/products/11859)
-- [SparkFun One Wire Digital Temperature Sensor - DS18B20](https://www.sparkfun.com/products/245)
-- [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
-- [SparkFun Thermocouple Connector - PCC-SMP-K](https://www.sparkfun.com/products/13612)
-
 ## Environmental
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
 - [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
 - [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
 - [SparkFun Atmospheric Sensor Breakout - BME280](https://www.sparkfun.com/products/13676)
 - [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
-- [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
-- [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
-- [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
 
 ## Bio Medical / Biometric
 - [SparkFun MyoWare Muscle Sensor Development Kit](https://www.sparkfun.com/products/13772)
@@ -142,19 +154,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun Vernier Sensor - Dual-Range Force Sensor](https://www.sparkfun.com/products/12873)
 - [SparkFun Pressure Sensor Breakout - MS5803-14BA](https://www.sparkfun.com/products/12909)
 - [SparkFun Flexiforce Pressure Sensor - 100lbs.](https://www.sparkfun.com/products/8685)
-
-## RFID / Barcode
-- [SparkFun RFID Starter Kit](https://www.sparkfun.com/products/13198)
-- [SparkFun RFID Reader ID-12LA (125 kHz)](https://www.sparkfun.com/products/11827)
-- [SparkFun RFID USB Reader](https://www.sparkfun.com/products/9963)
-- [SparkFun RFID Reader ID-3LA (125 kHz)](https://www.sparkfun.com/products/11862)
-- [SparkFun Magnetic Card Reader](https://www.sparkfun.com/products/11096)
-- [SparkFun Magnetic Card Blank - Low Coercivity](https://www.sparkfun.com/products/8675)
-- [SparkFun RFID Reader Breakout](https://www.sparkfun.com/products/13030)
-- [SparkFun RFID Tag (125kHz)](https://www.sparkfun.com/products/8310)
-- [SparkFun RFID Module - SM130 MIFARE® (13.56 MHz)](https://www.sparkfun.com/products/10126)
-- [SparkFun RFID Evaluation Shield - 13.56MHz](https://www.sparkfun.com/products/10406)
-- [SparkFun RFID Reader ID-20LA (125 kHz)](https://www.sparkfun.com/products/11828)
 
 ## Sound
 - [SparkFun Sound Detector](https://www.sparkfun.com/products/12642)
