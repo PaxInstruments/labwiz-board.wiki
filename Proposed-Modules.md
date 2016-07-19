@@ -292,6 +292,9 @@ Rotary and linear encoders. Each module port has at least two interrupt enabled 
 
 **Related modules and resources**
 - [SparkFun RedBot Sensor - Wheel Encoder](https://www.sparkfun.com/products/12617)
+- [Adafruit Barcode Reader/Scanner Module - CCD Camera - USB Interface](https://www.adafruit.com/products/1203)
+- [Adafruit Barcode Reader/Scanner Module - CCD Camera - PS/2 Interface](https://www.adafruit.com/products/1202)
+- [Adafruit Magstripe Reader - PS/2 Interface - 2 Tracks (1&2)](https://www.adafruit.com/products/854)
 
 ## Humidity
 The module can measure humidity directly on the module PCB. It could also measure humidity from a wired probe. This would be good for measuring humidity inside an environmental chamber
@@ -526,7 +529,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Foot switch](https://www.adafruit.com/products/423)
 - [Adafruit Liquid Flow Meter - Brass 1/2" Nominal Threaded](https://www.adafruit.com/products/833)
 - [Adafruit Pixy CMUcam5 Sensor](https://www.adafruit.com/products/1906)
-- [Adafruit Barcode Reader/Scanner Module - CCD Camera - USB Interface](https://www.adafruit.com/products/1203)
 - [Adafruit 2-Axis Joystick](https://www.adafruit.com/products/245)
 - [Adafruit BMP183 SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/products/1900)
 - [Adafruit Circular Soft Potentiometer (Ribbon Sensor)](https://www.adafruit.com/products/1069)
@@ -540,7 +542,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ4 - LV-EZ4](https://www.adafruit.com/products/982)
 - [Adafruit Heart Rate Educational Starter Pack with Polar Wireless Sensors](https://www.adafruit.com/products/1077)
 - [Maxbotix Ultrasonic Rangefinder - HRLV-EZ1 - HRLV-EZ1](https://www.adafruit.com/products/984)
-- [Adafruit Barcode Reader/Scanner Module - CCD Camera - PS/2 Interface](https://www.adafruit.com/products/1202)
 - [Adafruit Leap Motion Controller with SDK](https://www.adafruit.com/products/2106)
 - [Adafruit Melexis Contact-less Infrared Sensor - MLX90614 5V](https://www.adafruit.com/products/1748)
 - [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ0 - HRLV-EZ0](https://www.adafruit.com/products/983)
@@ -563,7 +564,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Coin Acceptor - Programmable 1 Coin Type](https://www.adafruit.com/products/786)
 - [Adafruit Humidity and Temperature Sensor - SHT15 Breakout - SHT15](https://www.adafruit.com/products/1638)
 - [Adafruit Infragram DIY Plant Analysis Webcam](https://www.adafruit.com/products/1722)
-- [Adafruit Magstripe Reader - PS/2 Interface - 2 Tracks (1&2)](https://www.adafruit.com/products/854)
 - [Adafruit Sensirion Temperature/Humidity Sensor - SHT11](https://www.adafruit.com/products/246)
 - [Adafruit Coobro Geo Kit - DIY GPS Geocaching Pendant](https://www.adafruit.com/products/652)
 - [Adafruit EM-406A GPS Module](https://www.adafruit.com/products/99)
