@@ -22,6 +22,7 @@ The IR transceiver module consists of an IR emitter and detector pair. It is cap
 - [SparkFun Line Sensor Breakout - QRE1113 (Digital)](https://www.sparkfun.com/products/9454)
 - [SparkFun Line Follower Array](https://www.sparkfun.com/products/13582)
 - [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
+- [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
 
 ## Camera Module
 The camera module consists of a CMOS or other array and optical element.
@@ -71,18 +72,32 @@ Simple light intensity sensing.
 - [SparkFun Light to Frequency Converter - TSL235R](https://www.sparkfun.com/products/9768)
 
 ## Photo Event Detector
+This module is designed to output an pulse or other digital signal to indicate an event has occurred. This is in contrast to a sensor like photocell that outputs an analog signal. An example implementation might be a photo cell connected to a voltage detector that outputs a signal when photocell voltage reaches a certain threshold.
+
+**Use case**
+- Act as an optical encoder
+- Use two detectors and a timer to determine an objects average speed between the two detectors
 
 **Related modules and resources**
-- [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
 - [SparkFun Photo Interrupter - GP1A57HRJ00F](https://www.sparkfun.com/products/9299)
 - [SparkFun Photo Interrupter Breakout Board - GP1A57HRJ00F](https://www.sparkfun.com/products/9322)
 
 ## Gas Sensor
+There are a series of gas sensors. We can lump them all in here for now.
+
+**Use cases**
+- Monitor the CO2 levels in a greenhouse
+- Monitor a beer brewing process
+- Indoor air quality monitoring
 
 **Related modules and resources**
 
 ## pH Sensor
 This may be complex enough to require a full sized module.
+
+**Use cases**
+- Monitor a chemical process (e.g. biomedical, etc.)
+- 
 
 **Related modules and resources**
 - [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
