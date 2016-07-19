@@ -1,7 +1,7 @@
-## Quantity-Specific Modules
+# Quantity-Specific Modules
 Discrete modules for measuring a specific type of quantity (temperature, distance, etc.).
 
-### Inertial Measurement Unit (IMU)
+## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
 
 **Similar modules**
@@ -29,30 +29,46 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
 - [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
 
-### Temperature - Thermocouple
-Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocoules
+## Temperature - Thermocouple
+Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
 
-### Temperature - RTD
+- [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
+- [SparkFun Thermocouple Connector - PCC-SMP-K](https://www.sparkfun.com/products/13612)
+- [SparkFun Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266)
+
+- [SparkFun Temperature Sensor - TMP36](https://www.sparkfun.com/products/10988)
+- [SparkFun Digital Temperature Sensor Breakout - TMP102](https://www.sparkfun.com/products/11931)
+- [SparkFun One Wire Digital Temperature Sensor - DS18B20](https://www.sparkfun.com/products/245)
+
+## Temperature - IR
+
+- [SparkFun Infrared Thermometer - MLX90614](https://www.sparkfun.com/products/9570)
+- [SparkFun Infrared Temperature Breakout - TMP006](https://www.sparkfun.com/products/11859)
+
+## Temperature - RTD
 Resistive temperature devices have the benefit of low cost and high accuracy. This is great if you know your general measurement range.
+- [SparkFun Thermistor 10K](https://www.sparkfun.com/products/250)
+- [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
+- [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
 
-### Encoders
+## Encoders
 Rotary and linear encoders. Each module port has at least two interrupt enabled GPIO pins.
 
-### Humidity
+## Humidity
 The module can measure humidity directly on the module PCB. It could also measure humidity from a wired probe. This would be good for measuring humidity inside an environmental chamber
 
-## Task-Specific Modules
+# Task-Specific Modules
 These are modules for a specific task (e.g. beer brewing, power supply testing, etc.).
 
-### Reflow oven controller
+## Reflow oven controller
 - How many temperature inputs?
 - How many control outputs?
 - What else is needed?
 
-## Reference Material
+# Reference Material
 This page lists resources we can use for various sensors.
 
-### Temperature
+## Temperature
 - [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
 - [SparkFun Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266)
 - [SparkFun Thermistor 10K](https://www.sparkfun.com/products/250)
@@ -65,7 +81,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
 - [SparkFun Thermocouple Connector - PCC-SMP-K](https://www.sparkfun.com/products/13612)
 
-### Environmental
+## Environmental
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
 - [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
 - [SparkFun Humidity and Temperature Sensor - RHT03](https://www.sparkfun.com/products/10167)
@@ -79,7 +95,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
 - [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
 
-### Bio Medical / Biometric
+## Bio Medical / Biometric
 - [SparkFun MyoWare Muscle Sensor Development Kit](https://www.sparkfun.com/products/13772)
 - [SparkFun MyoWare Muscle Sensor](https://www.sparkfun.com/products/13723)
 - [SparkFun Single Lead Heart Rate Monitor - AD8232](https://www.sparkfun.com/products/12650)
@@ -90,7 +106,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Fingerprint Scanner - 5V TTL (GT-511C1R)](https://www.sparkfun.com/products/13007)
 - [SparkFun Polar Heart Rate Monitor Interface](https://www.sparkfun.com/products/8661)
 
-### Force and Flex
+## Force and Flex
 - [SparkFun SparkFun Load Cell Amplifier - HX711](https://www.sparkfun.com/products/13230)
 - [SparkFun Flex Sensor 2.2"](https://www.sparkfun.com/products/10264)
 - [SparkFun Force Sensitive Resistor 0.5"](https://www.sparkfun.com/products/9375)
@@ -122,7 +138,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Pressure Sensor Breakout - MS5803-14BA](https://www.sparkfun.com/products/12909)
 - [SparkFun Flexiforce Pressure Sensor - 100lbs.](https://www.sparkfun.com/products/8685)
 
-### RFID / Barcode
+## RFID / Barcode
 - [SparkFun RFID Starter Kit](https://www.sparkfun.com/products/13198)
 - [SparkFun RFID Reader ID-12LA (125 kHz)](https://www.sparkfun.com/products/11827)
 - [SparkFun RFID USB Reader](https://www.sparkfun.com/products/9963)
@@ -135,13 +151,13 @@ This page lists resources we can use for various sensors.
 - [SparkFun RFID Evaluation Shield - 13.56MHz](https://www.sparkfun.com/products/10406)
 - [SparkFun RFID Reader ID-20LA (125 kHz)](https://www.sparkfun.com/products/11828)
 
-### Sound
+## Sound
 - [SparkFun Sound Detector](https://www.sparkfun.com/products/12642)
 - [SparkFun MEMS Microphone Breakout - INMP401 (ADMP401)](https://www.sparkfun.com/products/9868)
 - [SparkFun Electret Microphone Breakout](https://www.sparkfun.com/products/12758)
 - [SparkFun MEMS Microphone - INMP401 (ADMP401)](https://www.sparkfun.com/products/10028)
 
-### Distance / motion
+## Distance / motion
 - [SparkFun PIR Motion Sensor (JST)](https://www.sparkfun.com/products/13285)
 - [SparkFun ZX Distance and Gesture Sensor](https://www.sparkfun.com/products/12780)
 - [SparkFun SST Liquid Level Sensor](https://www.sparkfun.com/products/13835)
@@ -168,7 +184,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Ultrasonic Range Finder - XL-MaxSonar-EZ3](https://www.sparkfun.com/products/9494)
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ0](https://www.sparkfun.com/products/8502)
 
-### Light
+## Light
 - [SparkFun Programmable IR Receiver - SIS-2](https://www.sparkfun.com/products/8753)
 - [SparkFun CMOS Camera Module - 728x488](https://www.sparkfun.com/products/11745)
 - [SparkFun Light to Frequency Converter - TSL235R](https://www.sparkfun.com/products/9768)
@@ -188,7 +204,7 @@ This page lists resources we can use for various sensors.
 - [SparkFun Mini Photocell](https://www.sparkfun.com/products/9088)
 - [SparkFun LinkSprite JPEG Color Camera TTL Interface - Infrared](https://www.sparkfun.com/products/11610)
 
-### Gas
+## Gas
 - [SparkFun Gas Sensor Breakout Board](https://www.sparkfun.com/products/8891)
 - [SparkFun Vernier Sensor - Gas Pressure Sensor](https://www.sparkfun.com/products/12874)
 - [SparkFun LPG Gas Sensor - MQ-6](https://www.sparkfun.com/products/9405)
@@ -197,11 +213,11 @@ This page lists resources we can use for various sensors.
 - [SparkFun Hydrogen Gas Sensor - MQ-8](https://www.sparkfun.com/products/10916)
 - [SparkFun Carbon Monoxide Sensor - MQ-7](https://www.sparkfun.com/products/9403)
 
-### Humidity
+## Humidity
 - [SparkFun Humidity sensor - HH10D](https://www.sparkfun.com/products/10239)
 - [SparkFun Humidity Sensor Breakout - HIH-4030](https://www.sparkfun.com/products/9569)
 
-### Other Stuff
+## Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
 - [SparkFun HMC6343 Breakout](https://www.sparkfun.com/products/12916)
 - [SparkFun EasyVR Shield 3.0 - Voice Recognition Shield](https://www.sparkfun.com/products/13316)
