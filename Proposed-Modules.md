@@ -191,6 +191,9 @@ Module to interface with a flex sensor. This enables measurement of how much an 
 **Related modules and resources**
 - [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
 
+## GPS Unit
+
+
 ## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
 
@@ -462,7 +465,6 @@ This page lists resources we can use for various sensors.
 # Adafruit stuff
 - [Adafruit IR Break Beam Sensor - 3mm LEDs](https://www.adafruit.com/products/2167)
 - [Adafruit Photo cell (CdS photoresistor)](https://www.adafruit.com/products/161)
-- [Adafruit Ultimate GPS Breakout - 66 channel w/10 Hz updates - Version 3](https://www.adafruit.com/products/746)
 - [Adafruit Electret Microphone Amplifier - MAX4466 with Adjustable Gain](https://www.adafruit.com/products/1063)
 - [Adafruit Large Enclosed Piezo Element w/Wires](https://www.adafruit.com/products/1739)
 - [Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout - BNO055](https://www.adafruit.com/products/2472)
@@ -493,7 +495,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Short Flex Sensor](https://www.adafruit.com/products/1070)
 - [Adafruit MiCS5524 CO, Alcohol and VOC Gas Sensor Breakout](https://www.adafruit.com/products/3199)
 - [Adafruit Thermocouple Type-K Glass Braid Insulated - K](https://www.adafruit.com/products/270)
-- [Adafruit Ultimate GPS FeatherWing](https://www.adafruit.com/products/3133)
 - [Adafruit 12-Key Capacitive Touch Sensor Breakout - MPR121](https://www.adafruit.com/products/1982)
 - [Adafruit Magnetic contact switch (door sensor)](https://www.adafruit.com/products/375)
 - [Adafruit Square Force-Sensitive Resistor (FSR) - Interlink 406](https://www.adafruit.com/products/1075)
@@ -502,7 +503,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Silicon MEMS Microphone Breakout - SPW2430](https://www.adafruit.com/products/2716)
 - [Adafruit Tilt ball switch](https://www.adafruit.com/products/173)
 - [Adafruit Analog 2-axis Thumb Joystick with Select Button + Breakout Board](https://www.adafruit.com/products/512)
-- [Adafruit Ultimate GPS Logger Shield - Includes GPS Module](https://www.adafruit.com/products/1272)
 - [Adafruit GA1A12S202 Log-scale Analog Light Sensor](https://www.adafruit.com/products/1384)
 - [Adafruit Thermocouple Amplifier with 1-Wire Breakout Board - MAX31850K](https://www.adafruit.com/products/1727)
 - [Adafruit Mini Analog Joystick - 10K Potentiometers](https://www.adafruit.com/products/3102)
@@ -515,7 +515,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Reflective IR Sensor with 470 and 10K Resistors](https://www.adafruit.com/products/2349)
 - [Adafruit Membrane 1x4 Keypad + Extras](https://www.adafruit.com/products/1332)
 - [Adafruit MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/products/1893)
-- [Adafruit Ultimate GPS Module - 66 channel w/10 Hz updates - MTK3339 chipset](https://www.adafruit.com/products/790)
 - [Adafruit Slow Vibration Sensor Switch (Hard to trigger)](https://www.adafruit.com/products/1767)
 - [Adafruit Wired Miniature Electret Microphone](https://www.adafruit.com/products/1935)
 - [Adafruit Potentiometer Knob - Soft Touch T18 - White](https://www.adafruit.com/products/2047)
@@ -548,7 +547,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit MyoWare Muscle Sensor](https://www.adafruit.com/products/2699)
 - [Adafruit Miniature TTL Serial JPEG Camera with NTSC Video](https://www.adafruit.com/products/1386)
 - [Adafruit IR Distance Sensor - Includes Cable (100cm-500cm) - GP2Y0A710K0F](https://www.adafruit.com/products/1568)
-- [Adafruit Flora Wearable Ultimate GPS Module](https://www.adafruit.com/products/1059)
 - [Adafruit Extra-long force-sensitive resistor (FSR) - Interlink 408](https://www.adafruit.com/products/1071)
 - [Adafruit Chirp! The Plant Watering Alarm](https://www.adafruit.com/products/1965)
 - [Adafruit Foot switch](https://www.adafruit.com/products/423)
@@ -573,10 +571,7 @@ This page lists resources we can use for various sensors.
 - [Adafruit Coin Acceptor - Programmable 1 Coin Type](https://www.adafruit.com/products/786)
 - [Adafruit Infragram DIY Plant Analysis Webcam](https://www.adafruit.com/products/1722)
 - [Adafruit Sensirion Temperature/Humidity Sensor - SHT11](https://www.adafruit.com/products/246)
-- [Adafruit Coobro Geo Kit - DIY GPS Geocaching Pendant](https://www.adafruit.com/products/652)
-- [Adafruit EM-406A GPS Module](https://www.adafruit.com/products/99)
 - [Adafruit Laser Break Beam Sensor](https://www.adafruit.com/products/2122)
-- [Adafruit UP501 Breadboard-friendly 66 channel GPS module w/10 Hz updates - MTK3329](https://www.adafruit.com/products/660)
 - [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
 - [Adafruit 12" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/464)
 - [Adafruit 8" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/463)
