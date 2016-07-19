@@ -6,8 +6,16 @@ Discrete modules for measuring a specific type of quantity (temperature, distanc
 ## Extension board
 It may be desirable to externally mount a module. We can make a PCB and enclosure onto which a module can be mounted. The PCB and module can fit in a small enclosure. The PCB will have a connector and cable that can connect to the main device. an adapter module can be mounted in the main device to connect to the cable and pass signals from the cable to the host device. An alternative is to make both an internally mounted device and an externally device.
 
+## UV Sensor
+
 **Use cases**
 - A UV light sensor is mounted on a module PCB. The module is connected via an extension cable and mounted outdoors to measure sunlight while the main device is indoors for observation.
+
+**Related modules and resources**
+- [Adafruit Analog UV Light Sensor Breakout - GUVA-S12SD](https://www.adafruit.com/products/1918)
+- [Adafruit SI1145 Digital UV Index / IR / Visible Light Sensor](https://www.adafruit.com/products/1777)
+- [Adafruit VEML6070 UV Index Sensor Breakout](https://www.adafruit.com/products/2899)
+- [Adafruit Analog UV Light Sensor Breakout - GUVA-S12SD](https://www.adafruit.com/products/1918)
 
 ## IR Transceiver
 The IR transceiver module consists of an IR emitter and detector pair. It is capable of communicating with an IR transceiver in another unit. It can also emit IR signals to control televisions and other devices. It can communicate as an IR serial port.
@@ -213,6 +221,12 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
 - [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
 - [SparkFun 6 Degrees of Freedom Breakout - LSM303C](https://www.sparkfun.com/products/13303)
+- [Adafruit Triple-Axis Accelerometer - ±2/4/8g @ 14-bit - MMA8451](https://www.adafruit.com/products/2019)
+- [Adafruit LIS3DH Triple-Axis Accelerometer (+-2g/4g/8g/16g)](https://www.adafruit.com/products/2809)
+- [Adafruit ADXL326 - 5V ready triple-axis accelerometer (+-16g analog out)](https://www.adafruit.com/products/1018)
+- [Adafruit ADXL377 - High-G Triple-Axis Accelerometer (+-200g Analog Out)](https://www.adafruit.com/products/1413)
+- [Adafruit ADXL335 - 5V ready triple-axis accelerometer (+-3g analog out)](https://www.adafruit.com/products/163)
+- [Adafruit ADXL345 - Triple-Axis Accelerometer (+-2g/4g/8g/16g) w/ I2C/SPI](https://www.adafruit.com/products/1231)
 
 ## Barometric Pressure
 
@@ -223,6 +237,7 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
 - [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
 - [SparkFun Altitude/Pressure Sensor Breakout - MPL3115A2](https://www.sparkfun.com/products/11084)
+- [Adafruit BMP085 Barometric Pressure/Temperature/Altitude Sensor- 5V ready](https://www.adafruit.com/products/391)
 
 ## Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
@@ -256,6 +271,19 @@ Resistive temperature devices have the benefit of low cost and high accuracy. Th
 - [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
 - [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
 
+## Temperature - Analog
+
+**Use cases**
+
+**Related modules and resources**
+- [Adafruit Panel Temperature Meter / -30 to +70 °C](https://www.adafruit.com/products/576)
+- [Adafruit High Temp Waterproof DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/642)
+- [Adafruit DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/374)
+- [Adafruit Waterproof DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/381)
+- [Adafruit MCP9808 High Accuracy I2C Temperature Sensor Breakout Board](https://www.adafruit.com/products/1782)
+- [Adafruit TMP36 - Analog Temperature sensor - TMP36](https://www.adafruit.com/products/165)
+- [Adafruit BMP180 Barometric Pressure/Temperature/Altitude Sensor- 5V ready](https://www.adafruit.com/products/1603)
+
 ## RFID
 
 **Use cases**
@@ -278,6 +306,7 @@ Resistive temperature devices have the benefit of low cost and high accuracy. Th
 **Related modules and resources**
 - [SparkFun Magnetic Card Reader](https://www.sparkfun.com/products/11096)
 - [SparkFun Magnetic Card Blank - Low Coercivity](https://www.sparkfun.com/products/8675)
+- [Adafruit Magstripe Reader - PS/2 Interface - 3 Tracks (1&2&3)](https://www.adafruit.com/products/853)
 
 ## Barcode Scanner
 
@@ -308,6 +337,7 @@ The module can measure humidity directly on the module PCB. It could also measur
 - [SparkFun Humidity and Temperature Sensor Breakout - HIH6130](https://www.sparkfun.com/products/11295)
 - [SparkFun Humidity sensor - HH10D](https://www.sparkfun.com/products/10239)
 - [SparkFun Humidity Sensor Breakout - HIH-4030](https://www.sparkfun.com/products/9569)
+- [Adafruit Humidity and Temperature Sensor - SHT15 Breakout - SHT15](https://www.adafruit.com/products/1638)
 
 # Task-Specific Modules
 These are modules for a specific task (e.g. beer brewing, power supply testing, etc.).
@@ -338,6 +368,8 @@ This page lists resources we can use for various sensors.
 ## Geiger Counter
 - [SparkFun Geiger Tube](https://www.sparkfun.com/products/8875)
 - [SparkFun Geiger Counter](https://www.sparkfun.com/products/11345)
+- [Adafruit Geiger Counter Kit Case](https://www.adafruit.com/products/561)
+- [Adafruit Geiger Counter Kit - Radiation Sensor](https://www.adafruit.com/products/483)
 
 #
 #
@@ -392,8 +424,18 @@ This page lists resources we can use for various sensors.
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ2](https://www.sparkfun.com/products/8503)
 - [SparkFun Ultrasonic Range Finder - XL-MaxSonar-EZ3](https://www.sparkfun.com/products/9494)
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ0](https://www.sparkfun.com/products/8502)
-- [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
 - [SparkFun ToF Range Finder Breakout - VL6180](https://www.sparkfun.com/products/12784)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ1 - LV-EZ1](https://www.adafruit.com/products/172)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ4 - LV-EZ4](https://www.adafruit.com/products/982)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - HR-USB-EZ1 - MB1413](https://www.adafruit.com/products/1343)
+- [Adafruit Maxbotix Weather-Resistant Ultrasonic Rangefinder - MB7092 XL-MaxSonar-WRMA1](https://www.adafruit.com/products/1137)
+- [Adafruit Melexis Contact-less Infrared Sensor - MLX90614 5V](https://www.adafruit.com/products/1748)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ0 - HRLV-EZ0](https://www.adafruit.com/products/983)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ4 - HRLV-EZ4](https://www.adafruit.com/products/985)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ2 - LV-EZ2](https://www.adafruit.com/products/980)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ1 - HRLV-EZ1](https://www.adafruit.com/products/984)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ0 - LV-EZ0](https://www.adafruit.com/products/979)
+- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ3 - LV-EZ3](https://www.adafruit.com/products/981)
 
 ## Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
@@ -422,14 +464,11 @@ This page lists resources we can use for various sensors.
 - [Adafruit Photo cell (CdS photoresistor)](https://www.adafruit.com/products/161)
 - [Adafruit Ultimate GPS Breakout - 66 channel w/10 Hz updates - Version 3](https://www.adafruit.com/products/746)
 - [Adafruit Electret Microphone Amplifier - MAX4466 with Adjustable Gain](https://www.adafruit.com/products/1063)
-- [Adafruit TMP36 - Analog Temperature sensor - TMP36](https://www.adafruit.com/products/165)
 - [Adafruit Large Enclosed Piezo Element w/Wires](https://www.adafruit.com/products/1739)
 - [Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout - BNO055](https://www.adafruit.com/products/2472)
 - [Adafruit TSL2561 Digital Luminosity/Lux/Light Sensor Breakout](https://www.adafruit.com/products/439)
 - [Adafruit RGB Color Sensor with IR filter and White LED - TCS34725](https://www.adafruit.com/products/1334)
 - [Adafruit Plastic Water Solenoid Valve - 12V - 1/2" Nominal](https://www.adafruit.com/products/997)
-- [Adafruit MCP9808 High Accuracy I2C Temperature Sensor Breakout Board](https://www.adafruit.com/products/1782)
-- [Adafruit BMP180 Barometric Pressure/Temperature/Altitude Sensor- 5V ready](https://www.adafruit.com/products/1603)
 - [Adafruit Fast Vibration Sensor Switch (Easy to trigger)](https://www.adafruit.com/products/1766)
 - [Adafruit DHT22 temperature-humidity sensor + extras](https://www.adafruit.com/products/385)
 - [Adafruit Electret Microphone Amplifier - MAX9814 with Auto Gain Control](https://www.adafruit.com/products/1713)
@@ -439,10 +478,8 @@ This page lists resources we can use for various sensors.
 - [Adafruit Piezo Buzzer - PS1240](https://www.adafruit.com/products/160)
 - [Adafruit BME280 I2C or SPI Temperature Humidity Pressure Sensor](https://www.adafruit.com/products/2652)
 - [Adafruit IR (Infrared) Receiver Sensor - TSOP38238](https://www.adafruit.com/products/157)
-- [Adafruit Waterproof DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/381)
 - [Adafruit Photo Transistor Light Sensor](https://www.adafruit.com/products/2831)
 - [Adafruit AM2302 (wired DHT22) temperature-humidity sensor](https://www.adafruit.com/products/393)
-- [Adafruit Analog UV Light Sensor Breakout - GUVA-S12SD](https://www.adafruit.com/products/1918)
 - [Adafruit TSL2591 High Dynamic Range Digital Light Sensor](https://www.adafruit.com/products/1980)
 - [Adafruit Sensiron SHT31-D Temperature & Humidity Sensor Breakout](https://www.adafruit.com/products/2857)
 - [Adafruit Small Enclosed Piezo w/Wires](https://www.adafruit.com/products/1740)
@@ -450,14 +487,11 @@ This page lists resources we can use for various sensors.
 - [Adafruit Hall effect sensor - US5881LUA](https://www.adafruit.com/products/158)
 - [Adafruit Analog Output K-Type Thermocouple Amplifier - AD8495 Breakout](https://www.adafruit.com/products/1778)
 - [Adafruit Rotary Encoder + Extras](https://www.adafruit.com/products/377)
-- [Adafruit Triple-Axis Accelerometer - ±2/4/8g @ 14-bit - MMA8451](https://www.adafruit.com/products/2019)
 - [Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/products/2651)
-- [Adafruit DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/374)
 - [Adafruit 10K Precision Epoxy Thermistor - 3950 NTC](https://www.adafruit.com/products/372)
 - [Adafruit Medium Vibration Sensor Switch](https://www.adafruit.com/products/2384)
 - [Adafruit Short Flex Sensor](https://www.adafruit.com/products/1070)
 - [Adafruit MiCS5524 CO, Alcohol and VOC Gas Sensor Breakout](https://www.adafruit.com/products/3199)
-- [Adafruit LIS3DH Triple-Axis Accelerometer (+-2g/4g/8g/16g)](https://www.adafruit.com/products/2809)
 - [Adafruit Thermocouple Type-K Glass Braid Insulated - K](https://www.adafruit.com/products/270)
 - [Adafruit Ultimate GPS FeatherWing](https://www.adafruit.com/products/3133)
 - [Adafruit 12-Key Capacitive Touch Sensor Breakout - MPR121](https://www.adafruit.com/products/1982)
@@ -466,8 +500,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit DHT11 basic temperature-humidity sensor + extras](https://www.adafruit.com/products/386)
 - [Adafruit 10-DOF IMU Breakout - L3GD20H + LSM303 + BMP180](https://www.adafruit.com/products/1604)
 - [Adafruit Silicon MEMS Microphone Breakout - SPW2430](https://www.adafruit.com/products/2716)
-- [Adafruit ADXL335 - 5V ready triple-axis accelerometer (+-3g analog out)](https://www.adafruit.com/products/163)
-- [Adafruit ADXL345 - Triple-Axis Accelerometer (+-2g/4g/8g/16g) w/ I2C/SPI](https://www.adafruit.com/products/1231)
 - [Adafruit Tilt ball switch](https://www.adafruit.com/products/173)
 - [Adafruit Analog 2-axis Thumb Joystick with Select Button + Breakout Board](https://www.adafruit.com/products/512)
 - [Adafruit Ultimate GPS Logger Shield - Includes GPS Module](https://www.adafruit.com/products/1272)
@@ -475,18 +507,16 @@ This page lists resources we can use for various sensors.
 - [Adafruit Thermocouple Amplifier with 1-Wire Breakout Board - MAX31850K](https://www.adafruit.com/products/1727)
 - [Adafruit Mini Analog Joystick - 10K Potentiometers](https://www.adafruit.com/products/3102)
 - [Adafruit Liquid Flow Meter - Plastic 1/2" NPS Threaded](https://www.adafruit.com/products/828)
-- [Adafruit VEML6070 UV Index Sensor Breakout](https://www.adafruit.com/products/2899)
 - [Adafruit Membrane 3x4 Matrix Keypad + extras - 3x4](https://www.adafruit.com/products/419)
 - [Adafruit HTU21D-F Temperature & Humidity Sensor Breakout Board](https://www.adafruit.com/products/1899)
 - [Adafruit Standalone Momentary Capacitive Touch Sensor Breakout - AT42QT1010](https://www.adafruit.com/products/1374)
+- [Adafruit Standalone 5-Pad Capacitive Touch Sensor Breakout - AT42QT1070](https://www.adafruit.com/products/1362)
 - [Adafruit VCNL4010 Proximity/Light sensor](https://www.adafruit.com/products/466)
 - [Adafruit Reflective IR Sensor with 470 and 10K Resistors](https://www.adafruit.com/products/2349)
 - [Adafruit Membrane 1x4 Keypad + Extras](https://www.adafruit.com/products/1332)
 - [Adafruit MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/products/1893)
-- [Adafruit SI1145 Digital UV Index / IR / Visible Light Sensor](https://www.adafruit.com/products/1777)
 - [Adafruit Ultimate GPS Module - 66 channel w/10 Hz updates - MTK3339 chipset](https://www.adafruit.com/products/790)
 - [Adafruit Slow Vibration Sensor Switch (Hard to trigger)](https://www.adafruit.com/products/1767)
-- [Adafruit Standalone 5-Pad Capacitive Touch Sensor Breakout - AT42QT1070](https://www.adafruit.com/products/1362)
 - [Adafruit Wired Miniature Electret Microphone](https://www.adafruit.com/products/1935)
 - [Adafruit Potentiometer Knob - Soft Touch T18 - White](https://www.adafruit.com/products/2047)
 - [Adafruit Contact-less Infrared Thermopile Sensor Breakout - TMP007](https://www.adafruit.com/products/2023)
@@ -506,17 +536,13 @@ This page lists resources we can use for various sensors.
 - [Adafruit Fingerprint sensor](https://www.adafruit.com/products/751)
 - [Adafruit MPL115A2 - I2C Barometric Pressure/Temperature Sensor](https://www.adafruit.com/products/992)
 - [Adafruit IR distance sensor includes cable (20cm-150cm) - GP2Y0A02YK](https://www.adafruit.com/products/1031)
-- [Adafruit ADXL326 - 5V ready triple-axis accelerometer (+-16g analog out)](https://www.adafruit.com/products/1018)
 - [Adafruit Electret Microphone - 20Hz-20KHz Omnidirectional](https://www.adafruit.com/products/1064)
-- [Adafruit ADXL377 - High-G Triple-Axis Accelerometer (+-200g Analog Out)](https://www.adafruit.com/products/1413)
 - [Adafruit Sensor pack 900](https://www.adafruit.com/products/176)
 - [Adafruit Sharp GP2Y0D810Z0F Digital Distance Sensor with Pololu Carrier - GP2Y0D810Z0F](https://www.adafruit.com/products/1927)
 - [Adafruit Anemometer Wind Speed Sensor w/Analog Voltage Output](https://www.adafruit.com/products/1733)
 - [Adafruit Linear SoftPot (Ribbon Sensor) - 100mm](https://www.adafruit.com/products/178)
-- [Adafruit High Temp Waterproof DS18B20 Digital temperature sensor + extras](https://www.adafruit.com/products/642)
 - [Adafruit Muscle Sensor Surface EMG Electrodes - H124SG Covidien - Pack of 6](https://www.adafruit.com/products/2773)
 - [Adafruit Membrane LED Keypad + extras](https://www.adafruit.com/products/1333)
-- [Adafruit Panel Temperature Meter / -30 to +70 °C](https://www.adafruit.com/products/576)
 - [Adafruit Pulse Sensor Amped](https://www.adafruit.com/products/1093)
 - [Adafruit Soil Temperature/Moisture Sensor - SHT10](https://www.adafruit.com/products/1298)
 - [Adafruit MyoWare Muscle Sensor](https://www.adafruit.com/products/2699)
@@ -524,7 +550,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit IR Distance Sensor - Includes Cable (100cm-500cm) - GP2Y0A710K0F](https://www.adafruit.com/products/1568)
 - [Adafruit Flora Wearable Ultimate GPS Module](https://www.adafruit.com/products/1059)
 - [Adafruit Extra-long force-sensitive resistor (FSR) - Interlink 408](https://www.adafruit.com/products/1071)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ1 - LV-EZ1](https://www.adafruit.com/products/172)
 - [Adafruit Chirp! The Plant Watering Alarm](https://www.adafruit.com/products/1965)
 - [Adafruit Foot switch](https://www.adafruit.com/products/423)
 - [Adafruit Liquid Flow Meter - Brass 1/2" Nominal Threaded](https://www.adafruit.com/products/833)
@@ -533,39 +558,26 @@ This page lists resources we can use for various sensors.
 - [Adafruit BMP183 SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/products/1900)
 - [Adafruit Circular Soft Potentiometer (Ribbon Sensor)](https://www.adafruit.com/products/1069)
 - [Adafruit Weatherproof TTL Serial JPEG Camera with NTSC Video and IR LEDs](https://www.adafruit.com/products/613)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ0 - LV-EZ0](https://www.adafruit.com/products/979)
 - [Adafruit Melexis Contact-less Infrared Sensor - MLX90614 3V](https://www.adafruit.com/products/1747)
-- [Adafruit 12" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/464)
 - [Adafruit DIY Sensor Film Kit - 4x6" Small Kit](https://www.adafruit.com/products/1917)
-- [Adafruit 8" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/463)
 - [Adafruit PJRC Prop Shield with Motion Sensor for Teensy 3.2 and Teensy-LC](https://www.adafruit.com/products/3085)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ4 - LV-EZ4](https://www.adafruit.com/products/982)
 - [Adafruit Heart Rate Educational Starter Pack with Polar Wireless Sensors](https://www.adafruit.com/products/1077)
-- [Maxbotix Ultrasonic Rangefinder - HRLV-EZ1 - HRLV-EZ1](https://www.adafruit.com/products/984)
 - [Adafruit Leap Motion Controller with SDK](https://www.adafruit.com/products/2106)
-- [Adafruit Melexis Contact-less Infrared Sensor - MLX90614 5V](https://www.adafruit.com/products/1748)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ0 - HRLV-EZ0](https://www.adafruit.com/products/983)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - HRLV-EZ4 - HRLV-EZ4](https://www.adafruit.com/products/985)
 - [Adafruit 12" Standard eTape Liquid Level Sensor with Plastic Casing](https://www.adafruit.com/products/2656)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ3 - LV-EZ3](https://www.adafruit.com/products/981)
-- [Adafruit Maxbotix Weather-Resistant Ultrasonic Rangefinder - MB7092 XL-MaxSonar-WRMA1](https://www.adafruit.com/products/1137)
 - [Adafruit Touch screen (Nintendo DSL digitizer)](https://www.adafruit.com/products/333)
 - [Adafruit Coin Acceptor - Programmable 4 Coin Type](https://www.adafruit.com/products/787)
-- [Adafruit Geiger Counter Kit - Radiation Sensor](https://www.adafruit.com/products/483)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - LV-EZ2 - LV-EZ2](https://www.adafruit.com/products/980)
 - [Adafruit Capacitive Trackpad/Touchpad - Microcontroller-Friendly PS/2](https://www.adafruit.com/products/837)
 - [Adafruit Bare Conductive Touch Board](https://www.adafruit.com/products/2216)
-- [Adafruit Maxbotix Ultrasonic Rangefinder - HR-USB-EZ1 - MB1413](https://www.adafruit.com/products/1343)
-- [Adafruit Magstripe Reader - PS/2 Interface - 3 Tracks (1&2&3)](https://www.adafruit.com/products/853)
 - [Adafruit 12" Chemical eTape Liquid Level Sensor with Teflon Jacket](https://www.adafruit.com/products/1786)
-- [Adafruit Geiger Counter Kit Case](https://www.adafruit.com/products/561)
 - [Adafruit HDC1008 Temperature & Humidity Sensor Breakout Board](https://www.adafruit.com/products/2635)
-- [Adafruit BMP085 Barometric Pressure/Temperature/Altitude Sensor- 5V ready](https://www.adafruit.com/products/391)
 - [Adafruit Coin Acceptor - Programmable 1 Coin Type](https://www.adafruit.com/products/786)
-- [Adafruit Humidity and Temperature Sensor - SHT15 Breakout - SHT15](https://www.adafruit.com/products/1638)
 - [Adafruit Infragram DIY Plant Analysis Webcam](https://www.adafruit.com/products/1722)
 - [Adafruit Sensirion Temperature/Humidity Sensor - SHT11](https://www.adafruit.com/products/246)
 - [Adafruit Coobro Geo Kit - DIY GPS Geocaching Pendant](https://www.adafruit.com/products/652)
 - [Adafruit EM-406A GPS Module](https://www.adafruit.com/products/99)
 - [Adafruit Laser Break Beam Sensor](https://www.adafruit.com/products/2122)
 - [Adafruit UP501 Breadboard-friendly 66 channel GPS module w/10 Hz updates - MTK3329](https://www.adafruit.com/products/660)
+- [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
+- [Adafruit 12" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/464)
+- [Adafruit 8" eTape Liquid Level Sensor + extras](https://www.adafruit.com/products/463)
+
