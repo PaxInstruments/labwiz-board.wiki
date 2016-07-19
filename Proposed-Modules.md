@@ -91,24 +91,69 @@ There are a series of gas sensors. We can lump them all in here for now.
 - Indoor air quality monitoring
 
 **Related modules and resources**
+- [SparkFun Gas Sensor Breakout Board](https://www.sparkfun.com/products/8891)
+- [SparkFun Vernier Sensor - Gas Pressure Sensor](https://www.sparkfun.com/products/12874)
+- [SparkFun LPG Gas Sensor - MQ-6](https://www.sparkfun.com/products/9405)
+- [SparkFun Methane CNG Gas Sensor - MQ-4](https://www.sparkfun.com/products/9404)
+- [SparkFun Alcohol Gas Sensor - MQ-3](https://www.sparkfun.com/products/8880)
+- [SparkFun Hydrogen Gas Sensor - MQ-8](https://www.sparkfun.com/products/10916)
+- [SparkFun Carbon Monoxide Sensor - MQ-7](https://www.sparkfun.com/products/9403)
 
 ## pH Sensor
 This may be complex enough to require a full sized module.
 
 **Use cases**
 - Monitor a chemical process (e.g. biomedical, etc.)
-- 
+- Check aquarium water quality
 
 **Related modules and resources**
 - [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
 
-## Force Sensor
+## Load Sensor
+This is a module to interface with a load sensor, which measures force.
+
+**Use cases**
+- Scale for weighing objects
 
 **Related modules and resources**
+- [SparkFun SparkFun Load Cell Amplifier - HX711](https://www.sparkfun.com/products/13230)
+- [SparkFun Force Sensitive Resistor 0.5"](https://www.sparkfun.com/products/9375)
+- [SparkFun Force Sensitive Resistor - Small](https://www.sparkfun.com/products/9673)
+- [SparkFun Load Cell - 200kg, Disc (TAS606)](https://www.sparkfun.com/products/13332)
+- [SparkFun Load Cell - 50kg, Disc (TAS606)](https://www.sparkfun.com/products/13331)
+- [SparkFun Load Cell - 10kg, Wide Bar (TAL201)](https://www.sparkfun.com/products/13330)
+- [SparkFun Force Sensitive Resistor - Long](https://www.sparkfun.com/products/9674)
+- [SparkFun Load Sensor Combinator](https://www.sparkfun.com/products/13281)
+- [SparkFun Force Sensitive Resistor - Square](https://www.sparkfun.com/products/9376)
+- [SparkFun Load Sensor - 50kg](https://www.sparkfun.com/products/10245)
+- [SparkFun Vernier Sensor - Dual-Range Force Sensor](https://www.sparkfun.com/products/12873)
 
 ## Flex Sensor
+Module to interface with a flex sensor. This enables measurement of how much an object bends.
+
+**Use cases**
+- 
 
 **Related modules and resources**
+- [SparkFun Flex Sensor 2.2"](https://www.sparkfun.com/products/10264)
+- [SparkFun Flex Sensor 4.5"](https://www.sparkfun.com/products/8606)
+- [SparkFun Flexiforce Pressure Sensor - 25lbs (1" area)](https://www.sparkfun.com/products/11207)
+- [SparkFun SoftPot Membrane Potentiometer - 200mm](https://www.sparkfun.com/products/8679)
+- [SparkFun Flexiforce Pressure Sensor - 1lb.](https://www.sparkfun.com/products/8713)
+- [SparkFun Piezo Vibration Sensor - Large with Mass](https://www.sparkfun.com/products/9197)
+- [SparkFun Touch Potentiometer](https://www.sparkfun.com/products/13144)
+- [SparkFun Capacitive Touch Keypad - MPR121](https://www.sparkfun.com/products/12017)
+- [SparkFun Electret Microphone](https://www.sparkfun.com/products/8635)
+- [SparkFun Piezo Vibration Sensor - Small Vertical](https://www.sparkfun.com/products/9199)
+- [SparkFun Piezo Vibration Sensor - Small Horizontal](https://www.sparkfun.com/products/9198)
+- [SparkFun Capacitive Touch Sensor Controller - MPR121QR2](https://www.sparkfun.com/products/9604)
+- [SparkFun Piezo Element](https://www.sparkfun.com/products/10293)
+- [SparkFun Capacitive Touch Sensor Breakout - MPR121](https://www.sparkfun.com/products/9695)
+- [SparkFun Flexiforce Pressure Sensor - 25lbs.](https://www.sparkfun.com/products/8712)
+- [SparkFun SoftPot Membrane Potentiometer - 50mm](https://www.sparkfun.com/products/8680)
+- [SparkFun Touch Shield](https://www.sparkfun.com/products/12013)
+- [SparkFun Pressure Sensor Breakout - MS5803-14BA](https://www.sparkfun.com/products/12909)
+- [SparkFun Flexiforce Pressure Sensor - 100lbs.](https://www.sparkfun.com/products/8685)
 
 ## Soil Moisture
 
@@ -209,6 +254,8 @@ The module can measure humidity directly on the module PCB. It could also measur
 - [SparkFun Humidity and Temperature Sensor Breakout - Si7021](https://www.sparkfun.com/products/13763)
 - [SparkFun Humidity and Temperature Sensor Breakout - SHT15](https://www.sparkfun.com/products/13683)
 - [SparkFun Humidity and Temperature Sensor Breakout - HIH6130](https://www.sparkfun.com/products/11295)
+- [SparkFun Humidity sensor - HH10D](https://www.sparkfun.com/products/10239)
+- [SparkFun Humidity Sensor Breakout - HIH-4030](https://www.sparkfun.com/products/9569)
 
 # Task-Specific Modules
 These are modules for a specific task (e.g. beer brewing, power supply testing, etc.).
@@ -236,38 +283,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun Fingerprint Scanner - TTL (GT-511C3)](https://www.sparkfun.com/products/11792)
 - [SparkFun Fingerprint Scanner - 5V TTL (GT-511C1R)](https://www.sparkfun.com/products/13007)
 - [SparkFun Polar Heart Rate Monitor Interface](https://www.sparkfun.com/products/8661)
-
-## Force and Flex
-- [SparkFun SparkFun Load Cell Amplifier - HX711](https://www.sparkfun.com/products/13230)
-- [SparkFun Flex Sensor 2.2"](https://www.sparkfun.com/products/10264)
-- [SparkFun Force Sensitive Resistor 0.5"](https://www.sparkfun.com/products/9375)
-- [SparkFun Flex Sensor 4.5"](https://www.sparkfun.com/products/8606)
-- [SparkFun Force Sensitive Resistor - Small](https://www.sparkfun.com/products/9673)
-- [SparkFun Load Cell - 200kg, Disc (TAS606)](https://www.sparkfun.com/products/13332)
-- [SparkFun Flexiforce Pressure Sensor - 25lbs (1" area)](https://www.sparkfun.com/products/11207)
-- [SparkFun Load Cell - 50kg, Disc (TAS606)](https://www.sparkfun.com/products/13331)
-- [SparkFun SoftPot Membrane Potentiometer - 200mm](https://www.sparkfun.com/products/8679)
-- [SparkFun Load Cell - 10kg, Wide Bar (TAL201)](https://www.sparkfun.com/products/13330)
-- [SparkFun Force Sensitive Resistor - Long](https://www.sparkfun.com/products/9674)
-- [SparkFun Flexiforce Pressure Sensor - 1lb.](https://www.sparkfun.com/products/8713)
-- [SparkFun Piezo Vibration Sensor - Large with Mass](https://www.sparkfun.com/products/9197)
-- [SparkFun Load Sensor Combinator](https://www.sparkfun.com/products/13281)
-- [SparkFun Touch Potentiometer](https://www.sparkfun.com/products/13144)
-- [SparkFun Capacitive Touch Keypad - MPR121](https://www.sparkfun.com/products/12017)
-- [SparkFun Electret Microphone](https://www.sparkfun.com/products/8635)
-- [SparkFun Piezo Vibration Sensor - Small Vertical](https://www.sparkfun.com/products/9199)
-- [SparkFun Piezo Vibration Sensor - Small Horizontal](https://www.sparkfun.com/products/9198)
-- [SparkFun Capacitive Touch Sensor Controller - MPR121QR2](https://www.sparkfun.com/products/9604)
-- [SparkFun Force Sensitive Resistor - Square](https://www.sparkfun.com/products/9376)
-- [SparkFun Load Sensor - 50kg](https://www.sparkfun.com/products/10245)
-- [SparkFun Piezo Element](https://www.sparkfun.com/products/10293)
-- [SparkFun Capacitive Touch Sensor Breakout - MPR121](https://www.sparkfun.com/products/9695)
-- [SparkFun Flexiforce Pressure Sensor - 25lbs.](https://www.sparkfun.com/products/8712)
-- [SparkFun SoftPot Membrane Potentiometer - 50mm](https://www.sparkfun.com/products/8680)
-- [SparkFun Touch Shield](https://www.sparkfun.com/products/12013)
-- [SparkFun Vernier Sensor - Dual-Range Force Sensor](https://www.sparkfun.com/products/12873)
-- [SparkFun Pressure Sensor Breakout - MS5803-14BA](https://www.sparkfun.com/products/12909)
-- [SparkFun Flexiforce Pressure Sensor - 100lbs.](https://www.sparkfun.com/products/8685)
 
 ## Sound
 - [SparkFun Sound Detector](https://www.sparkfun.com/products/12642)
@@ -302,20 +317,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun Ultrasonic Range Finder - XL-MaxSonar-EZ3](https://www.sparkfun.com/products/9494)
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ0](https://www.sparkfun.com/products/8502)
 
-## Light
-
-## Gas
-- [SparkFun Gas Sensor Breakout Board](https://www.sparkfun.com/products/8891)
-- [SparkFun Vernier Sensor - Gas Pressure Sensor](https://www.sparkfun.com/products/12874)
-- [SparkFun LPG Gas Sensor - MQ-6](https://www.sparkfun.com/products/9405)
-- [SparkFun Methane CNG Gas Sensor - MQ-4](https://www.sparkfun.com/products/9404)
-- [SparkFun Alcohol Gas Sensor - MQ-3](https://www.sparkfun.com/products/8880)
-- [SparkFun Hydrogen Gas Sensor - MQ-8](https://www.sparkfun.com/products/10916)
-- [SparkFun Carbon Monoxide Sensor - MQ-7](https://www.sparkfun.com/products/9403)
-
-## Humidity
-- [SparkFun Humidity sensor - HH10D](https://www.sparkfun.com/products/10239)
-- [SparkFun Humidity Sensor Breakout - HIH-4030](https://www.sparkfun.com/products/9569)
 
 ## Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
