@@ -26,6 +26,19 @@ The IR transceiver module consists of an IR emitter and detector pair. It is cap
 - [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
 - [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
 
+
+## Current and voltage
+- [SparkFun Low Current Sensor Breakout - ACS712](https://www.sparkfun.com/products/8883)
+- [SparkFun Non-Invasive Current Sensor - 30A](https://www.sparkfun.com/products/11005)
+- [SparkFun AttoPilot Voltage and Current Sense Breakout - 180A](https://www.sparkfun.com/products/10644)
+- [SparkFun Current Sensor Breakout - INA169](https://www.sparkfun.com/products/12040)
+
+## Capacitive touch
+- [SparkFun Capacitive Touch Breakout - AT42QT1010](https://www.sparkfun.com/products/12041)
+
+## Particle sensor
+- [SparkFun Optical Dust Sensor - GP2Y1010AU0F](https://www.sparkfun.com/products/9689)
+
 ## Camera Module
 The camera module consists of a CMOS or other array and optical element.
 
@@ -316,6 +329,10 @@ There are a number of weather stations out there. Let's interface with them. Wha
 # Reference Material
 This page lists resources we can use for various sensors.
 
+## Geiger Counter
+- [SparkFun Geiger Tube](https://www.sparkfun.com/products/8875)
+- [SparkFun Geiger Counter](https://www.sparkfun.com/products/11345)
+
 #
 #
 #
@@ -372,7 +389,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
 - [SparkFun ToF Range Finder Breakout - VL6180](https://www.sparkfun.com/products/12784)
 
-
 ## Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
 - [SparkFun HMC6343 Breakout](https://www.sparkfun.com/products/12916)
@@ -397,20 +413,3 @@ This page lists resources we can use for various sensors.
 - [SparkFun UDB5 - PIC UAV Development Board](https://www.sparkfun.com/products/11703)
 - [SparkFun RedBot Sensor - Wheel Encoder](https://www.sparkfun.com/products/12617)
 - [SparkFun H2OhNo! ATtiny Dev Board / Water Alarm](https://www.sparkfun.com/products/12069)
-
-
-## Current and voltage
-- [SparkFun Low Current Sensor Breakout - ACS712](https://www.sparkfun.com/products/8883)
-- [SparkFun Non-Invasive Current Sensor - 30A](https://www.sparkfun.com/products/11005)
-- [SparkFun AttoPilot Voltage and Current Sense Breakout - 180A](https://www.sparkfun.com/products/10644)
-- [SparkFun Current Sensor Breakout - INA169](https://www.sparkfun.com/products/12040)
-
-## Capacitive touch
-- [SparkFun Capacitive Touch Breakout - AT42QT1010](https://www.sparkfun.com/products/12041)
-
-## Geiger Counter
-- [SparkFun Geiger Tube](https://www.sparkfun.com/products/8875)
-- [SparkFun Geiger Counter](https://www.sparkfun.com/products/11345)
-
-## Particle sensor
-- [SparkFun Optical Dust Sensor - GP2Y1010AU0F](https://www.sparkfun.com/products/9689)
