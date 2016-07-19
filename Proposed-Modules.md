@@ -34,7 +34,6 @@ The IR transceiver module consists of an IR emitter and detector pair. It is cap
 - [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
 - [SparkFun Optical Detector / Phototransistor - QRD1114](https://www.sparkfun.com/products/246)
 
-
 ## Current and voltage
 - [SparkFun Low Current Sensor Breakout - ACS712](https://www.sparkfun.com/products/8883)
 - [SparkFun Non-Invasive Current Sensor - 30A](https://www.sparkfun.com/products/11005)
@@ -96,6 +95,8 @@ Simple light intensity sensing.
 - [SparkFun Ambient Light Sensor Breakout - TEMT6000](https://www.sparkfun.com/products/8688)
 - [SparkFun Mini Photocell](https://www.sparkfun.com/products/9088)
 - [SparkFun Light to Frequency Converter - TSL235R](https://www.sparkfun.com/products/9768)
+- [Adafruit Photo Transistor Light Sensor](https://www.adafruit.com/products/2831)
+- [Adafruit Photo cell (CdS photoresistor)](https://www.adafruit.com/products/161)
 
 ## Photo Event Detector
 This module is designed to output an pulse or other digital signal to indicate an event has occurred. This is in contrast to a sensor like photocell that outputs an analog signal. An example implementation might be a photo cell connected to a voltage detector that outputs a signal when photocell voltage reaches a certain threshold.
@@ -170,13 +171,10 @@ Module to interface with a flex sensor. This enables measurement of how much an 
 - [SparkFun Flexiforce Pressure Sensor - 1lb.](https://www.sparkfun.com/products/8713)
 - [SparkFun Piezo Vibration Sensor - Large with Mass](https://www.sparkfun.com/products/9197)
 - [SparkFun Touch Potentiometer](https://www.sparkfun.com/products/13144)
-- [SparkFun Capacitive Touch Keypad - MPR121](https://www.sparkfun.com/products/12017)
 - [SparkFun Electret Microphone](https://www.sparkfun.com/products/8635)
 - [SparkFun Piezo Vibration Sensor - Small Vertical](https://www.sparkfun.com/products/9199)
 - [SparkFun Piezo Vibration Sensor - Small Horizontal](https://www.sparkfun.com/products/9198)
-- [SparkFun Capacitive Touch Sensor Controller - MPR121QR2](https://www.sparkfun.com/products/9604)
 - [SparkFun Piezo Element](https://www.sparkfun.com/products/10293)
-- [SparkFun Capacitive Touch Sensor Breakout - MPR121](https://www.sparkfun.com/products/9695)
 - [SparkFun Flexiforce Pressure Sensor - 25lbs.](https://www.sparkfun.com/products/8712)
 - [SparkFun SoftPot Membrane Potentiometer - 50mm](https://www.sparkfun.com/products/8680)
 - [SparkFun Touch Shield](https://www.sparkfun.com/products/12013)
@@ -321,6 +319,21 @@ Resistive temperature devices have the benefit of low cost and high accuracy. Th
 - [SparkFun Magnetic Card Reader](https://www.sparkfun.com/products/11096)
 - [SparkFun Magnetic Card Blank - Low Coercivity](https://www.sparkfun.com/products/8675)
 - [Adafruit Magstripe Reader - PS/2 Interface - 3 Tracks (1&2&3)](https://www.adafruit.com/products/853)
+
+## Capacitive touch
+
+**Use cases**
+
+**Related modules and resources**
+- [Adafruit 12-Key Capacitive Touch Sensor Breakout - MPR121](https://www.adafruit.com/products/1982)
+- [Adafruit Standalone Momentary Capacitive Touch Sensor Breakout - AT42QT1010](https://www.adafruit.com/products/1374)
+- [Adafruit Standalone 5-Pad Capacitive Touch Sensor Breakout - AT42QT1070](https://www.adafruit.com/products/1362)
+- [Adafruit Standalone Toggle Capacitive Touch Sensor Breakout - AT42QT1012](https://www.adafruit.com/products/1375)
+- [Adafruit CAP1188 - 8-Key Capacitive Touch Sensor Breakout - I2C or SPI](https://www.adafruit.com/products/1602)
+- [SparkFun Capacitive Touch Sensor Breakout - MPR121](https://www.sparkfun.com/products/9695)
+- [SparkFun Capacitive Touch Sensor Controller - MPR121QR2](https://www.sparkfun.com/products/9604)
+- [SparkFun Capacitive Touch Keypad - MPR121](https://www.sparkfun.com/products/12017)
+- [Adafruit Capacitive Trackpad/Touchpad - Microcontroller-Friendly PS/2](https://www.adafruit.com/products/837)
 
 ## Barcode Scanner
 
@@ -475,7 +488,6 @@ This page lists resources we can use for various sensors.
 
 # Adafruit stuff
 - [Adafruit IR Break Beam Sensor - 3mm LEDs](https://www.adafruit.com/products/2167)
-- [Adafruit Photo cell (CdS photoresistor)](https://www.adafruit.com/products/161)
 - [Adafruit Electret Microphone Amplifier - MAX4466 with Adjustable Gain](https://www.adafruit.com/products/1063)
 - [Adafruit Large Enclosed Piezo Element w/Wires](https://www.adafruit.com/products/1739)
 - [Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout - BNO055](https://www.adafruit.com/products/2472)
@@ -491,7 +503,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Piezo Buzzer - PS1240](https://www.adafruit.com/products/160)
 - [Adafruit BME280 I2C or SPI Temperature Humidity Pressure Sensor](https://www.adafruit.com/products/2652)
 - [Adafruit IR (Infrared) Receiver Sensor - TSOP38238](https://www.adafruit.com/products/157)
-- [Adafruit Photo Transistor Light Sensor](https://www.adafruit.com/products/2831)
 - [Adafruit AM2302 (wired DHT22) temperature-humidity sensor](https://www.adafruit.com/products/393)
 - [Adafruit TSL2591 High Dynamic Range Digital Light Sensor](https://www.adafruit.com/products/1980)
 - [Adafruit Sensiron SHT31-D Temperature & Humidity Sensor Breakout](https://www.adafruit.com/products/2857)
@@ -506,7 +517,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Short Flex Sensor](https://www.adafruit.com/products/1070)
 - [Adafruit MiCS5524 CO, Alcohol and VOC Gas Sensor Breakout](https://www.adafruit.com/products/3199)
 - [Adafruit Thermocouple Type-K Glass Braid Insulated - K](https://www.adafruit.com/products/270)
-- [Adafruit 12-Key Capacitive Touch Sensor Breakout - MPR121](https://www.adafruit.com/products/1982)
 - [Adafruit Magnetic contact switch (door sensor)](https://www.adafruit.com/products/375)
 - [Adafruit Square Force-Sensitive Resistor (FSR) - Interlink 406](https://www.adafruit.com/products/1075)
 - [Adafruit DHT11 basic temperature-humidity sensor + extras](https://www.adafruit.com/products/386)
@@ -520,8 +530,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Liquid Flow Meter - Plastic 1/2" NPS Threaded](https://www.adafruit.com/products/828)
 - [Adafruit Membrane 3x4 Matrix Keypad + extras - 3x4](https://www.adafruit.com/products/419)
 - [Adafruit HTU21D-F Temperature & Humidity Sensor Breakout Board](https://www.adafruit.com/products/1899)
-- [Adafruit Standalone Momentary Capacitive Touch Sensor Breakout - AT42QT1010](https://www.adafruit.com/products/1374)
-- [Adafruit Standalone 5-Pad Capacitive Touch Sensor Breakout - AT42QT1070](https://www.adafruit.com/products/1362)
 - [Adafruit VCNL4010 Proximity/Light sensor](https://www.adafruit.com/products/466)
 - [Adafruit Reflective IR Sensor with 470 and 10K Resistors](https://www.adafruit.com/products/2349)
 - [Adafruit Membrane 1x4 Keypad + Extras](https://www.adafruit.com/products/1332)
@@ -533,8 +541,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit Adafruit ALS-PT19 Analog Light Sensor Breakout](https://www.adafruit.com/products/2748)
 - [Adafruit AM2315 - Encased I2C Temperature/Humidity Sensor](https://www.adafruit.com/products/1293)
 - [Adafruit IR distance sensor includes cable (10cm-80cm) - GP2Y0A21YK0F](https://www.adafruit.com/products/164)
-- [Adafruit Standalone Toggle Capacitive Touch Sensor Breakout - AT42QT1012](https://www.adafruit.com/products/1375)
-- [Adafruit CAP1188 - 8-Key Capacitive Touch Sensor Breakout - I2C or SPI](https://www.adafruit.com/products/1602)
 - [Adafruit Long Flex sensor](https://www.adafruit.com/products/182)
 - [Adafruit PSP 2-Axis Analog Thumb Joystick](https://www.adafruit.com/products/444)
 - [Adafruit Brass Liquid Solenoid Valve - 12V - 1/2 NPS](https://www.adafruit.com/products/996)
@@ -575,7 +581,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit 12" Standard eTape Liquid Level Sensor with Plastic Casing](https://www.adafruit.com/products/2656)
 - [Adafruit Touch screen (Nintendo DSL digitizer)](https://www.adafruit.com/products/333)
 - [Adafruit Coin Acceptor - Programmable 4 Coin Type](https://www.adafruit.com/products/787)
-- [Adafruit Capacitive Trackpad/Touchpad - Microcontroller-Friendly PS/2](https://www.adafruit.com/products/837)
 - [Adafruit Bare Conductive Touch Board](https://www.adafruit.com/products/2216)
 - [Adafruit 12" Chemical eTape Liquid Level Sensor with Teflon Jacket](https://www.adafruit.com/products/1786)
 - [Adafruit HDC1008 Temperature & Humidity Sensor Breakout Board](https://www.adafruit.com/products/2635)
