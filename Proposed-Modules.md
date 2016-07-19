@@ -1,7 +1,19 @@
 # Quantity-Specific Modules
-Discrete modules for measuring a specific type of quantity (temperature, distance, etc.).
+Discrete modules for measuring a specific type of quantity (temperature, distance, etc.). Some modules are best suited to have a sensor mounted directly on the module PCB while others are best suited for mounting on the end of a cable.
+
+## Extension board
+It may be desirable to externally mount a module. We can make a PCB and enclosure onto which a module can be mounted. The PCB and module can fit in a small enclosure. The PCB will have a connector and cable that can connect to the main device. an adapter module can be mounted in the main device to connect to the cable and pass signals from the cable to the host device. An alternative is to make both an internally mounted device and an externally device.
+
+**Use cases**
+- A UV light sensor is mounted on a module PCB. The module is connected via an extension cable and mounted outdoors to measure sunlight while the main device is indoors for observation.
 
 ## IR Transceiver
+The IR transceiver module consists of an IR emitter and detector pair. It is capable of communicating with an IR transceiver in another unit. It can also emit IR signals to control televisions and other devices. It can communicate as an IR serial port.
+
+**Use cases**
+- Home entertainment control system
+- Device to device communication
+- TV-B-Gone
 
 **Related modules and resources**
 - [SparkFun Programmable IR Receiver - SIS-2](https://www.sparkfun.com/products/8753)
@@ -12,22 +24,45 @@ Discrete modules for measuring a specific type of quantity (temperature, distanc
 - [SparkFun RedBot Sensor - Line Follower](https://www.sparkfun.com/products/11769)
 
 ## Camera Module
+The camera module consists of a CMOS or other array and optical element.
+
+**Use cases**
+- Camera
+- Motion detector
+- Color detector
 
 **Related modules and resources**
 - [SparkFun CMOS Camera Module - 728x488](https://www.sparkfun.com/products/11745)
 - [SparkFun LinkSprite JPEG Color Camera TTL Interface - Infrared](https://www.sparkfun.com/products/11610)
 
 ## UV Sensor
+This is a simple UV sensor. The sensor should be exposed on the outside of the enclosure. It is possible to have a sensor on the end of a cable that interfaces with the module board. This way the sensor can be mounted on a surface other than the enclosure.
+
+**Use cases**
+- Monitor outdoor UV light exposure
+- Monitor UV exposure of reptiles and other animals in a terrarium
 
 **Related modules and resources**
 - [SparkFun UV Sensor Breakout - ML8511](https://www.sparkfun.com/products/12705)
 
 ## RGB Sensor
+SMD component that outputs data based on the presence of light throughout the visible spectrum.
+
+**Use cases**
+- Machine to sort different colored marbles or other objects
+- Detect a specific color in a specific part of a TV screen to confirm presence of a logo
 
 **Related modules and resources**
 - [SparkFun RGB Light Sensor - ISL29125](https://www.sparkfun.com/products/12829)
 
 ## Light Sensor
+Simple light intensity sensing.
+
+**Use cases**
+- Detect if a refrigerator door is open
+- Detect the status of a device status light (e.g. microwave, washing machine)
+- Input of an automatic light dimer
+- Confirm that a light timer is working properly
 
 **Related modules and resources**
 - [SparkFun Luminosity Sensor Breakout - TSL2561](https://www.sparkfun.com/products/12055)
