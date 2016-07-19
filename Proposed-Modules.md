@@ -37,6 +37,7 @@ The camera module consists of a CMOS or other array and optical element.
 **Related modules and resources**
 - [SparkFun CMOS Camera Module - 728x488](https://www.sparkfun.com/products/11745)
 - [SparkFun LinkSprite JPEG Color Camera TTL Interface - Infrared](https://www.sparkfun.com/products/11610)
+- [SparkFun LinkSprite JPEG Color Camera TTL Interface - 2MP](https://www.sparkfun.com/products/12804)
 
 ## UV Sensor
 This is a simple UV sensor. The sensor should be exposed on the outside of the enclosure. It is possible to have a sensor on the end of a cable that interfaces with the module board. This way the sensor can be mounted on a surface other than the enclosure.
@@ -110,6 +111,7 @@ This may be complex enough to require a full sized module.
 
 **Related modules and resources**
 - [SparkFun pH Sensor Kit](https://www.sparkfun.com/products/10972)
+- [SparkFun Vernier Sensor - pH Sensor](https://www.sparkfun.com/products/12872)
 
 ## Load Sensor
 This is a module to interface with a load sensor, which measures force.
@@ -122,6 +124,7 @@ This is a module to interface with a load sensor, which measures force.
 - [SparkFun Force Sensitive Resistor 0.5"](https://www.sparkfun.com/products/9375)
 - [SparkFun Force Sensitive Resistor - Small](https://www.sparkfun.com/products/9673)
 - [SparkFun Load Cell - 200kg, Disc (TAS606)](https://www.sparkfun.com/products/13332)
+- [SparkFun Load Cell - 10kg, Straight Bar (TAL220)](https://www.sparkfun.com/products/13329)
 - [SparkFun Load Cell - 50kg, Disc (TAS606)](https://www.sparkfun.com/products/13331)
 - [SparkFun Load Cell - 10kg, Wide Bar (TAL201)](https://www.sparkfun.com/products/13330)
 - [SparkFun Force Sensitive Resistor - Long](https://www.sparkfun.com/products/9674)
@@ -204,6 +207,7 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
 - [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
 - [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
+- [SparkFun Altitude/Pressure Sensor Breakout - MPL3115A2](https://www.sparkfun.com/products/11084)
 
 ## Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
@@ -332,7 +336,8 @@ This page lists resources we can use for various sensors.
 - [SparkFun Fingerprint Scanner - 5V TTL (GT-511C1R)](https://www.sparkfun.com/products/13007)
 - [SparkFun Polar Heart Rate Monitor Interface](https://www.sparkfun.com/products/8661)
 
-## Sound
+## Sound and voice
+- [SparkFun EasyVR Shield 3.0 - Voice Recognition Shield](https://www.sparkfun.com/products/13316)
 - [SparkFun Sound Detector](https://www.sparkfun.com/products/12642)
 - [SparkFun MEMS Microphone Breakout - INMP401 (ADMP401)](https://www.sparkfun.com/products/9868)
 - [SparkFun Electret Microphone Breakout](https://www.sparkfun.com/products/12758)
@@ -364,18 +369,13 @@ This page lists resources we can use for various sensors.
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ2](https://www.sparkfun.com/products/8503)
 - [SparkFun Ultrasonic Range Finder - XL-MaxSonar-EZ3](https://www.sparkfun.com/products/9494)
 - [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ0](https://www.sparkfun.com/products/8502)
+- [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
+- [SparkFun ToF Range Finder Breakout - VL6180](https://www.sparkfun.com/products/12784)
 
 
 ## Other Stuff
 - [SparkFun FLiR Dev Kit](https://www.sparkfun.com/products/13233)
 - [SparkFun HMC6343 Breakout](https://www.sparkfun.com/products/12916)
-- [SparkFun EasyVR Shield 3.0 - Voice Recognition Shield](https://www.sparkfun.com/products/13316)
-- [SparkFun Low Current Sensor Breakout - ACS712](https://www.sparkfun.com/products/8883)
-- [SparkFun MyoWare LED Shield](https://www.sparkfun.com/products/13688)
-- [SparkFun Non-Invasive Current Sensor - 30A](https://www.sparkfun.com/products/11005)
-- [SparkFun AttoPilot Voltage and Current Sense Breakout - 180A](https://www.sparkfun.com/products/10644)
-- [SparkFun Altitude/Pressure Sensor Breakout - MPL3115A2](https://www.sparkfun.com/products/11084)
-- [SparkFun Geiger Counter](https://www.sparkfun.com/products/11345)
 - [SparkFun Dissolved Oxygen Kit](https://www.sparkfun.com/products/11194)
 - [SparkFun Vernier Interface Shield](https://www.sparkfun.com/products/12858)
 - [SparkFun AttoPilot Voltage and Current Sense Breakout - 90A](https://www.sparkfun.com/products/9028)
@@ -385,26 +385,32 @@ This page lists resources we can use for various sensors.
 - [SparkFun Line Sensor Breakout - QRE1113 (Analog)](https://www.sparkfun.com/products/9453)
 - [SparkFun Bare Conductive Touch Board](https://www.sparkfun.com/products/13298)
 - [SparkFun Electrical Conductivity Kit](https://www.sparkfun.com/products/12908)
-- [SparkFun Current Sensor Breakout - INA169](https://www.sparkfun.com/products/12040)
 - [SparkFun Geophone - SM-24](https://www.sparkfun.com/products/11744)
-- [SparkFun Liquid Level Sensor - 8"](https://www.sparkfun.com/products/10221)
-- [SparkFun Capacitive Touch Breakout - AT42QT1010](https://www.sparkfun.com/products/12041)
 - [SparkFun Magnetic Door Switch Set](https://www.sparkfun.com/products/13247)
 - [SparkFun Piezo Vibration Sensor - Large](https://www.sparkfun.com/products/9196)
 - [SparkFun SoftPot Membrane Potentiometer - 500mm](https://www.sparkfun.com/products/8681)
-- [SparkFun Load Cell - 10kg, Straight Bar (TAL220)](https://www.sparkfun.com/products/13329)
 - [SparkFun Tilt Sensor - AT407](https://www.sparkfun.com/products/10289)
-- [SparkFun LinkSprite JPEG Color Camera TTL Interface - 2MP](https://www.sparkfun.com/products/12804)
-- [SparkFun ToF Range Finder Breakout - VL6180](https://www.sparkfun.com/products/12784)
 - [SparkFun Coulomb Counter Breakout - LTC4150](https://www.sparkfun.com/products/12052)
 - [SparkFun RedBot Sensor - Mechanical Bumper](https://www.sparkfun.com/products/11999)
-- [SparkFun Optical Dust Sensor - GP2Y1010AU0F](https://www.sparkfun.com/products/9689)
 - [SparkFun Hall Effect Sensor - US1881](https://www.sparkfun.com/products/9312)
 - [SparkFun AttoPilot Voltage and Current Sense Breakout - 45A](https://www.sparkfun.com/products/10643)
 - [SparkFun UDB5 - PIC UAV Development Board](https://www.sparkfun.com/products/11703)
 - [SparkFun RedBot Sensor - Wheel Encoder](https://www.sparkfun.com/products/12617)
 - [SparkFun H2OhNo! ATtiny Dev Board / Water Alarm](https://www.sparkfun.com/products/12069)
+
+
+## Current and voltage
+- [SparkFun Low Current Sensor Breakout - ACS712](https://www.sparkfun.com/products/8883)
+- [SparkFun Non-Invasive Current Sensor - 30A](https://www.sparkfun.com/products/11005)
+- [SparkFun AttoPilot Voltage and Current Sense Breakout - 180A](https://www.sparkfun.com/products/10644)
+- [SparkFun Current Sensor Breakout - INA169](https://www.sparkfun.com/products/12040)
+
+## Capacitive touch
+- [SparkFun Capacitive Touch Breakout - AT42QT1010](https://www.sparkfun.com/products/12041)
+
+## Geiger Counter
 - [SparkFun Geiger Tube](https://www.sparkfun.com/products/8875)
-- [SparkFun British Telecom Connector - BTA (female)](https://www.sparkfun.com/products/12753)
-- [SparkFun Vernier Sensor - pH Sensor](https://www.sparkfun.com/products/12872)
-- [SparkFun British Telecom Connector - BTD (female)](https://www.sparkfun.com/products/12754)
+- [SparkFun Geiger Counter](https://www.sparkfun.com/products/11345)
+
+## Particle sensor
+- [SparkFun Optical Dust Sensor - GP2Y1010AU0F](https://www.sparkfun.com/products/9689)
