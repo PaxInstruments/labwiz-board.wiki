@@ -1,3 +1,5 @@
+
+
 # Quantity-Specific Modules
 Discrete modules for measuring a specific type of quantity (temperature, distance, etc.). Some modules are best suited to have a sensor mounted directly on the module PCB while others are best suited for mounting on the end of a cable.
 
@@ -157,11 +159,16 @@ Module to interface with a flex sensor. This enables measurement of how much an 
 
 ## Soil Moisture
 
+**Use cases**
+- Monitor the moisture level of a house plant
+
 **Related modules and resources**
 - [SparkFun Soil Moisture Sensor](https://www.sparkfun.com/products/13322)
 
 ## Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
+
+**Use cases**
 
 **Related modules and resources**
 - [SparkFun 9 Degrees of Freedom - Razor IMU](https://www.sparkfun.com/products/10736)
@@ -190,12 +197,18 @@ Modules that uses gyros, accelerometers, or compass. This seems very popular.
 - [SparkFun 6 Degrees of Freedom Breakout - LSM303C](https://www.sparkfun.com/products/13303)
 
 ## Barometric Pressure
+
+**Use cases**
+
+**Related modules and resources**
 - [SparkFun Barometric Pressure Sensor Breakout - BMP180](https://www.sparkfun.com/products/11824)
 - [SparkFun Barometric Sensor Breakout - T5403](https://www.sparkfun.com/products/12039)
 - [SparkFun Barometric Pressure Sensor Breakout - MPL115A1](https://www.sparkfun.com/products/9721)
 
 ## Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocouples.
+
+**Use cases**
 
 **Related modules and resources**
 - [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
@@ -207,6 +220,8 @@ Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-t
 
 ## Temperature - IR
 
+**Use cases**
+
 **Related modules and resources**
 - [SparkFun Infrared Thermometer - MLX90614](https://www.sparkfun.com/products/9570)
 - [SparkFun Infrared Temperature Breakout - TMP006](https://www.sparkfun.com/products/11859)
@@ -215,12 +230,16 @@ Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-t
 ## Temperature - RTD
 Resistive temperature devices have the benefit of low cost and high accuracy. This is great if you know your general measurement range.
 
+**Use cases**
+
 **Related modules and resources**
 - [SparkFun Thermistor 10K](https://www.sparkfun.com/products/250)
 - [SparkFun Vernier Sensor - Stainless Steel Temperature Probe](https://www.sparkfun.com/products/12871)
 - [SparkFun Temperature Sensor - Waterproof (DS18B20)](https://www.sparkfun.com/products/11050)
 
 ## RFID
+
+**Use cases**
 
 **Related modules and resources**
 - [SparkFun RFID Starter Kit](https://www.sparkfun.com/products/13198)
@@ -235,19 +254,29 @@ Resistive temperature devices have the benefit of low cost and high accuracy. Th
 
 ## Magnetic Strip Reader
 
+**Use cases**
+
 **Related modules and resources**
 - [SparkFun Magnetic Card Reader](https://www.sparkfun.com/products/11096)
 - [SparkFun Magnetic Card Blank - Low Coercivity](https://www.sparkfun.com/products/8675)
 
 ## Barcode Scanner
 
+**Use cases**
+
 **Related modules and resources**
 
 ## Encoders
 Rotary and linear encoders. Each module port has at least two interrupt enabled GPIO pins.
 
+**Use cases**
+
+**Related modules and resources**
+
 ## Humidity
 The module can measure humidity directly on the module PCB. It could also measure humidity from a wired probe. This would be good for measuring humidity inside an environmental chamber
+
+**Use cases**
 
 **Related modules and resources**
 - [SparkFun Humidity and Temperature Sensor - RHT03](https://www.sparkfun.com/products/10167)
@@ -265,13 +294,32 @@ These are modules for a specific task (e.g. beer brewing, power supply testing, 
 - How many control outputs?
 - What else is needed?
 
-# Reference Material
-This page lists resources we can use for various sensors.
+**Use cases**
 
-## Environmental
+**Related modules and resources**
+
+## Weather station
+There are a number of weather stations out there. Let's interface with them. What would it take?
+
+**Use cases**
+- Monitor local weather data
+
+**Related modules and resources**
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
 - [SparkFun Weather Shield](https://www.sparkfun.com/products/12081)
 - [SparkFun Atmospheric Sensor Breakout - BME280](https://www.sparkfun.com/products/13676)
+
+# Reference Material
+This page lists resources we can use for various sensors.
+
+#
+#
+#
+#
+#
+#
+#
+#
 
 ## Bio Medical / Biometric
 - [SparkFun MyoWare Muscle Sensor Development Kit](https://www.sparkfun.com/products/13772)
@@ -292,10 +340,10 @@ This page lists resources we can use for various sensors.
 
 ## Distance / motion
 - [SparkFun PIR Motion Sensor (JST)](https://www.sparkfun.com/products/13285)
+- [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ1](https://www.sparkfun.com/products/639)
 - [SparkFun ZX Distance and Gesture Sensor](https://www.sparkfun.com/products/12780)
 - [SparkFun SST Liquid Level Sensor](https://www.sparkfun.com/products/13835)
 - [SparkFun ToF Range Finder Sensor - VL6180](https://www.sparkfun.com/products/12785)
-- [SparkFun Ultrasonic Range Finder - LV-MaxSonar-EZ1](https://www.sparkfun.com/products/639)
 - [SparkFun Infrared Proximity Sensor Short Range - Sharp GP2Y0A41SK0F](https://www.sparkfun.com/products/12728)
 - [SparkFun Infrared Proximity Sensor Long Range - Sharp GP2Y0A02YK0F](https://www.sparkfun.com/products/8958)
 - [SparkFun Infrared Proximity Sensor - Sharp GP2Y0A21YK](https://www.sparkfun.com/products/242)
