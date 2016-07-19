@@ -4,6 +4,31 @@ Discrete modules for measuring a specific type of quantity (temperature, distanc
 ### Inertial Measurement Unit (IMU)
 Modules that uses gyros, accelerometers, or compass. This seems very popular.
 
+**Similar modules**
+- [SparkFun 9 Degrees of Freedom - Razor IMU](https://www.sparkfun.com/products/10736)
+- [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL335](https://www.sparkfun.com/products/9269)
+- [SparkFun Triple Axis Accelerometer and Gyro Breakout - MPU-6050](https://www.sparkfun.com/products/11028)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL345](https://www.sparkfun.com/products/9836)
+- [SparkFun 9 Degrees of Freedom - Sensor Stick](https://www.sparkfun.com/products/10724)
+- [SparkFun 6 Degrees of Freedom IMU Digital Combo Board - ITG3200/ADXL345](https://www.sparkfun.com/products/10121)
+- [SparkFun Triple Axis Accelerometer Breakout - MMA8452Q](https://www.sparkfun.com/products/12756)
+- [SparkFun Triple Axis Magnetometer Breakout - HMC5883L](https://www.sparkfun.com/products/10530)
+- [SparkFun 6 Degrees of Freedom Breakout - LSM6DS3](https://www.sparkfun.com/products/13339)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL362](https://www.sparkfun.com/products/11446)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL377](https://www.sparkfun.com/products/12803)
+- [SparkFun Triple Axis Magnetometer Breakout - MAG3110](https://www.sparkfun.com/products/12670)
+- [SparkFun Triple Axis Accelerometer Breakout - LIS331](https://www.sparkfun.com/products/10345)
+- [SparkFun 3-Axis Gyro/Accelerometer IC - MPU-6050](https://www.sparkfun.com/products/10937)
+- [SparkFun Triple Axis Accelerometer - LIS331HH](https://www.sparkfun.com/products/9755)
+- [SparkFun 3-Axis MEMS Accelerometer - MMA8452Q](https://www.sparkfun.com/products/10953)
+- [SparkFun Triple Axis Accelerometer - ADXL345](https://www.sparkfun.com/products/9045)
+- [SparkFun Triple Axis Accelerometer Breakout - ADXL337](https://www.sparkfun.com/products/12786)
+- [SparkFun Tri-Axis Gyro Breakout - L3G4200D](https://www.sparkfun.com/products/10612)
+- [SparkFun RedBot Sensor - Accelerometer](https://www.sparkfun.com/products/12589)
+- [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
+- [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
+
 ### Temperature - Thermocouple
 Thermocouples have a wide temperature range (_[what range?]_). The T400 uses K-type thermocoules
 
@@ -39,31 +64,6 @@ This page lists resources we can use for various sensors.
 - [SparkFun One Wire Digital Temperature Sensor - DS18B20](https://www.sparkfun.com/products/245)
 - [SparkFun Thermocouple Type-K - Glass Braid Insulated (Bare Wire)](https://www.sparkfun.com/products/251)
 - [SparkFun Thermocouple Connector - PCC-SMP-K](https://www.sparkfun.com/products/13612)
-
-### Inertial measurement unit (IMU)
-- [SparkFun 9 Degrees of Freedom - Razor IMU](https://www.sparkfun.com/products/10736)
-- [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284)
-- [SparkFun Triple Axis Accelerometer Breakout - ADXL335](https://www.sparkfun.com/products/9269)
-- [SparkFun Triple Axis Accelerometer and Gyro Breakout - MPU-6050](https://www.sparkfun.com/products/11028)
-- [SparkFun Triple Axis Accelerometer Breakout - ADXL345](https://www.sparkfun.com/products/9836)
-- [SparkFun 9 Degrees of Freedom - Sensor Stick](https://www.sparkfun.com/products/10724)
-- [SparkFun 6 Degrees of Freedom IMU Digital Combo Board - ITG3200/ADXL345](https://www.sparkfun.com/products/10121)
-- [SparkFun Triple Axis Accelerometer Breakout - MMA8452Q](https://www.sparkfun.com/products/12756)
-- [SparkFun Triple Axis Magnetometer Breakout - HMC5883L](https://www.sparkfun.com/products/10530)
-- [SparkFun 6 Degrees of Freedom Breakout - LSM6DS3](https://www.sparkfun.com/products/13339)
-- [SparkFun Triple Axis Accelerometer Breakout - ADXL362](https://www.sparkfun.com/products/11446)
-- [SparkFun Triple Axis Accelerometer Breakout - ADXL377](https://www.sparkfun.com/products/12803)
-- [SparkFun Triple Axis Magnetometer Breakout - MAG3110](https://www.sparkfun.com/products/12670)
-- [SparkFun Triple Axis Accelerometer Breakout - LIS331](https://www.sparkfun.com/products/10345)
-- [SparkFun 3-Axis Gyro/Accelerometer IC - MPU-6050](https://www.sparkfun.com/products/10937)
-- [SparkFun Triple Axis Accelerometer - LIS331HH](https://www.sparkfun.com/products/9755)
-- [SparkFun 3-Axis MEMS Accelerometer - MMA8452Q](https://www.sparkfun.com/products/10953)
-- [SparkFun Triple Axis Accelerometer - ADXL345](https://www.sparkfun.com/products/9045)
-- [SparkFun Triple Axis Accelerometer Breakout - ADXL337](https://www.sparkfun.com/products/12786)
-- [SparkFun Tri-Axis Gyro Breakout - L3G4200D](https://www.sparkfun.com/products/10612)
-- [SparkFun RedBot Sensor - Accelerometer](https://www.sparkfun.com/products/12589)
-- [SparkFun Single Axis Accelerometer Breakout - ADXL193 (+/-250g)](https://www.sparkfun.com/products/9332)
-- [SparkFun Triple-Axis Digital-Output Gyro Breakout - ITG-3200](https://www.sparkfun.com/products/11977)
 
 ### Environmental
 - [SparkFun Weather Meters](https://www.sparkfun.com/products/8942)
