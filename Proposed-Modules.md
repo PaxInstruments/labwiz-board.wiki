@@ -6,6 +6,14 @@ Discrete modules for measuring a specific type of quantity (temperature, distanc
 ## Extension board
 It may be desirable to externally mount a module. We can make a PCB and enclosure onto which a module can be mounted. The PCB and module can fit in a small enclosure. The PCB will have a connector and cable that can connect to the main device. an adapter module can be mounted in the main device to connect to the cable and pass signals from the cable to the host device. An alternative is to make both an internally mounted device and an externally device.
 
+## Seeed Grove Adapter
+A simple interface adapter module that allows Seeed Studio's Grove modules to connect to the main board.
+
+**Use cases**
+
+**Related modules and resources**
+- [Seeed Studio Grove Base Shield (pdf)](http://www.seeedstudio.com/wiki/images/0/03/Base_Shield_v2.pdf)
+
 ## UV Sensor
 
 **Use cases**
