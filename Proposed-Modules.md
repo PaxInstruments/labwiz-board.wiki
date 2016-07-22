@@ -5,6 +5,22 @@ The sales number for modules can help us determine what products to make.
 
 We can have two types of breakouts. We can fit three small modules or one large one. We can make small modules for individual sensors. The large modules can be for functional devices that require more than one discrete component.
 
+# Discrete modules
+Discrete modules are simple boards. Each discrete module fits in a single slot of the three available slots of the T400D development board.
+
+Each module may have one or more ICs as long as they are intimately related. For example, a thermocouple module may have an ADC to measure voltage from the thermocouple and a seperate IC to measure junction temperature. A good discrete module candidate will meet the following criteria.
+
+- All components will fit onto a single discrete module board
+- All components that do not need to be outside the enclosure can be housed within the enclosure
+- The enclosure can be properly assembled with the module in place
+- The module does not interfere with neighboring modules, the main PCB, or the enclosure
+- The module can be operated at 3.3V or with a boot converter on the module operating with a 3.3V input
+- The module can have any number of i2c devices
+- The module can require up to one of either a lot device, analog output to MCU, or digital output to MCU
+- The module requires no more than one SPI device
+- There exists Arduino libraries for all module ICs
+- There exists Eagle files for all IC components
+
 ## Extension board
 It may be desirable to externally mount a module. We can make a PCB and enclosure onto which a module can be mounted. The PCB and module can fit in a small enclosure. The PCB will have a connector and cable that can connect to the main device. an adapter module can be mounted in the main device to connect to the cable and pass signals from the cable to the host device. An alternative is to make both an internally mounted device and an externally device.
 
@@ -16,11 +32,6 @@ A simple interface adapter module that allows Seeed Studio's Grove modules to co
 **Related modules and resources**
 - [Seeed Studio Grove Base Shield (pdf)](http://www.seeedstudio.com/wiki/images/0/03/Base_Shield_v2.pdf)
 - [Grove modules](https://www.seeedstudio.com/grove-c-45.html)
-
-# Discrete modules
-Discrete modules are simple boards. Each discrete module fits in a single slot of the three available slots of the T400D development board.
-
-Each module may have one or more ICs as long as they are intimately related. For example, a thermocouple module may have an ADC to measure voltage from the thermocouple and a seperate IC to measure junction temperature. A good discrete module candidate will meet the following criteria.
 
 ## UV Sensor
 
