@@ -43,7 +43,7 @@ This alcohol gas sensor is sold by Sparkfun. From Sparkfun's description: "This 
 This would probably require a ninety degree PCB on the top panel.
 
 Simple schematic for similar sensor:  
-![image](mq3-schematic.png)
+
 
 **Related modules and resources**
 - [SparkFun Alcohol Gas Sensor - MQ-3](https://www.sparkfun.com/products/8880)
