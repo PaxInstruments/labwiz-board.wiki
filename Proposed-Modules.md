@@ -33,6 +33,22 @@ A simple interface adapter module that allows Seeed Studio's Grove modules to co
 - [Seeed Studio Grove Base Shield (pdf)](http://www.seeedstudio.com/wiki/images/0/03/Base_Shield_v2.pdf)
 - [Grove modules](https://www.seeedstudio.com/grove-c-45.html)
 
+## Alcohol gas sensor
+__Status:__  In discovery phase  
+__Evaluation:__ Good candidate  
+__Requirements:__  Will likely require the sensor be mounted on the top panel PCB.
+
+This alcohol gas sensor is sold by Sparkfun. From Sparkfun's description: "This alcohol sensor is suitable for detecting alcohol concentration on your breath... It has a high sensitivity and fast response time. Sensor provides an analog resistive output based on alcohol concentration. The drive circuit is very simple, all it needs is one resistor. A simple interface could be a 0-3.3V ADC."
+
+This would probably require a ninety degree PCB on the top panel.
+
+Simple schematic for similar sensor:  
+![image](mq3-schematic.png)
+
+**Related modules and resources**
+- [SparkFun Alcohol Gas Sensor - MQ-3](https://www.sparkfun.com/products/8880)
+See https://www.sparkfun.com/products/8880, http://shieldlist.org/gfxhax/drinkshield and https://code.google.com/p/drinkshield/
+
 ## UV Sensor
 
 **Use cases**
@@ -201,7 +217,6 @@ There are a series of gas sensors. We can lump them all in here for now.
 - [SparkFun Vernier Sensor - Gas Pressure Sensor](https://www.sparkfun.com/products/12874)
 - [SparkFun LPG Gas Sensor - MQ-6](https://www.sparkfun.com/products/9405)
 - [SparkFun Methane CNG Gas Sensor - MQ-4](https://www.sparkfun.com/products/9404)
-- [SparkFun Alcohol Gas Sensor - MQ-3](https://www.sparkfun.com/products/8880)
 - [SparkFun Hydrogen Gas Sensor - MQ-8](https://www.sparkfun.com/products/10916)
 - [SparkFun Carbon Monoxide Sensor - MQ-7](https://www.sparkfun.com/products/9403)
 
