@@ -554,6 +554,9 @@ This page lists resources we can use for various sensors.
 - [Adafruit Geiger Counter Kit Case](https://www.adafruit.com/products/561)
 - [Adafruit Geiger Counter Kit - Radiation Sensor](https://www.adafruit.com/products/483)
 
+## PIC Module
+People love using PIC microcontrollers. We can make a full sized module that has a PIC microcontroller that interfaces with the main board and a breakout header along the top edge. We should get some input from PIC users on what they think would be useful. I've [posted an issue](https://github.com/PaxInstruments/armwiz-board/issues/29).
+
 #
 #
 #
