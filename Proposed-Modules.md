@@ -1,5 +1,3 @@
-
-
 # Quantity-Specific Modules
 Discrete modules for measuring a specific type of quantity (temperature, distance, etc.). Some modules are best suited to have a sensor mounted directly on the module PCB while others are best suited for mounting on the end of a cable.
 
@@ -13,6 +11,7 @@ A simple interface adapter module that allows Seeed Studio's Grove modules to co
 
 **Related modules and resources**
 - [Seeed Studio Grove Base Shield (pdf)](http://www.seeedstudio.com/wiki/images/0/03/Base_Shield_v2.pdf)
+- [Grove modules](https://www.seeedstudio.com/grove-c-45.html)
 
 ## UV Sensor
 
@@ -646,8 +645,6 @@ This page lists resources we can use for various sensors.
 - [Adafruit DIY Sensor Film Kit - 4x6" Small Kit](https://www.adafruit.com/products/1917)
 - [Adafruit PJRC Prop Shield with Motion Sensor for Teensy 3.2 and Teensy-LC](https://www.adafruit.com/products/3085)
 - [Adafruit Leap Motion Controller with SDK](https://www.adafruit.com/products/2106)
-
-
 
 ## ITEM
 **Use cases**
