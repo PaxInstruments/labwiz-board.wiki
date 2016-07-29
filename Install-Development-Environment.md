@@ -1,5 +1,6 @@
 
 # Install VirtualBox
+Download the latest version of VirtualBox from https://www.virtualbox.org/wiki/Downloads
 
 # Install Ubuntu
 If your system is 32-bit, download [ubuntu-16.04-server-i386.iso](http://releases.ubuntu.com/xenial/ubuntu-16.04-server-i386.iso)
