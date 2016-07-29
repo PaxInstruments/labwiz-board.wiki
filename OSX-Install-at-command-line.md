@@ -1,4 +1,4 @@
-'''
+```
 cd ~/Desktop
 mkdir armDownloads
 cd armDownloads/
